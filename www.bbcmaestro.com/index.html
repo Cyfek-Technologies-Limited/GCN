@@ -192,6 +192,9 @@
 <li class="nav-item bm-nav-item">
 <a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline " href="/courses">All Courses</a>
 </li>
+<li class="nav-item bm-nav-item">
+<a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline " href="/episodes">Episodes</a>
+</li>
 <li class="nav-item bm-nav-item"><a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline" href="/advisory">Advisory</a></li>
 <li class="mt-4 text-center mt-lg-0">
 <p class="font-sm text-neutral-50 d-lg-none">Already have an account?
@@ -405,213 +408,32 @@ Access all courses for just <span class="">₦30,000</span> a month
 
 <!-- gcn:course-catalog:end -->
           <div class="u-section-padding-top-lg bg-neutral-900">
-            <link rel="stylesheet" href="/assets.reviews.io/css/widgets/carousel-widget__t%3D2023092909.css">
-<link rel="stylesheet" href="/assets.reviews.io/iconfont/reviewsio-icons/style__t%3D2023092909.css">
-
-<div class="container bm-container-md">
-    <div id="reviewsio-carousel-widget" data-controller="analytics--interactions" data-analytics--interactions-config-value="{&quot;prefix&quot;:&quot;ReviewsIO&quot;,&quot;interactions&quot;:[{&quot;selector&quot;:&quot;.R-ReviewsioLogo__image&quot;,&quot;type&quot;:&quot;click&quot;,&quot;name&quot;:&quot;Link Click&quot;,&quot;extractor&quot;:&quot;link&quot;},{&quot;selector&quot;:&quot;.CarouselWidget__list&quot;,&quot;type&quot;:[&quot;wheel&quot;,&quot;swipe&quot;,&quot;click&quot;],&quot;name&quot;:&quot;Interaction&quot;}],&quot;debounce&quot;:true,&quot;once&quot;:true}">
+<section class="container bm-container-md" aria-labelledby="gcn-highlights">
+  <h2 class="vc-h2 text-white mb-4" id="gcn-highlights">Explore GCN</h2>
+  <div class="row">
+    <div class="col-12 col-md-4 mb-3">
+      <article class="bg-neutral-800 rounded p-4 h-100">
+        <h3 class="h4 text-white">Practical masterclasses</h3>
+        <p class="text-neutral-200">Learn how to position your brand, build a content strategy, raise capital, and improve the systems behind your business.</p>
+        <a class="cta-link has-underline text-neutral-50" href="/courses">Browse masterclasses</a>
+      </article>
+    </div>
+    <div class="col-12 col-md-4 mb-3">
+      <article class="bg-neutral-800 rounded p-4 h-100">
+        <h3 class="h4 text-white">Conversations about African business</h3>
+        <p class="text-neutral-200">Watch 10 Questions and Talk Shows for discussions on building brands, finding funding, and scaling a business in Africa.</p>
+        <a class="cta-link has-underline text-neutral-50" href="/episodes">Explore episodes</a>
+      </article>
+    </div>
+    <div class="col-12 col-md-4 mb-3">
+      <article class="bg-neutral-800 rounded p-4 h-100">
+        <h3 class="h4 text-white">Advisory for your business</h3>
+        <p class="text-neutral-200">Get support with brand positioning, customer acquisition, and using AI to improve sales and marketing workflows.</p>
+        <a class="cta-link has-underline text-neutral-50" href="/advisory">Explore advisory services</a>
+      </article>
+    </div>
   </div>
-</div>
-<script>
-  function loadReviewsIoWidgetScript() {
-    script = document.createElement("script");
-    script.type = "text/javascript";
-    script.async = true;
-    script.src = "https://widget.reviews.io/carousel-inline-iframeless/dist.js?_t=2023092909";
-    script.onload = renderReviewsIoWidget;
-    document.getElementsByTagName("head")[0].appendChild(script);
-  }
-
-  function renderReviewsIoWidget() {
-    new carouselInlineWidget(
-      'reviewsio-carousel-widget',
-      {
-        /*account ID:*/
-        store: 'www.bbcmaestro.com',
-        sku: "",
-        lang: 'en',
-        carousel_type: 'default',
-        styles_carousel: 'CarouselWidget--sideHeader--withcards',
-        /*Widget settings:*/
-        options:{
-          general:{
-            /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/
-            review_type: "company, product",
-            /*Minimum number of reviews required for widget to be displayed*/
-            min_reviews: '1',
-            /*Maximum number of reviews to include in the carousel widget.*/
-            max_reviews: '20',
-            address_format: 'COUNTRY',
-            /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/
-            enable_auto_scroll: 10000,
-          },
-          header:{
-            /*Show overall rating stars*/
-            enable_overall_stars: true,
-            rating_decimal_places: 1,
-          },
-          reviews: {
-            /*Show customer name*/
-            enable_customer_name: true,
-            /*Show customer location*/
-            enable_customer_location: true,
-            /*Show "verified review" badge*/
-            enable_verified_badge: true,
-            /*Show "verified subscriber" badge*/
-            enable_subscriber_badge: true,
-            /*Show "I recommend this product" badge (Only for product reviews)*/
-            enable_recommends_badge: true,
-            /*Show photos attached to reviews*/
-            enable_photos: true,
-            /*Show videos attached to reviews*/
-            enable_videos: true,
-            /*Show when review was written*/
-            enable_review_date: true,
-            /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/
-            disable_same_customer: true,
-            /*Minimum star rating*/
-            min_review_percent: "4",
-            /*Show 3rd party review source*/
-            third_party_source: true,
-            /*Hide reviews without comments (still shows if review has a photo)*/
-            hide_empty_reviews: true,
-            /*Show product name*/
-            enable_product_name: true,
-            /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/
-            tags: "",
-            /*Show branch, only one input*/
-            branch: "",
-            enable_branch_name: false,
-          },
-          popups: {
-            /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/
-            enable_review_popups:  true,
-            /*Show "was this review helpful" buttons*/
-            enable_helpful_buttons: true,
-            /*Show how many times review was upvoted as helpful*/
-            enable_helpful_count: true,
-            /*Show share buttons*/
-            enable_share_buttons: true,
-          },
-        },
-        translations: {
-          verified_customer:  "Verified Customer",
-        },
-        styles:{
-          /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/
-          '--base-font-size': '16px',
-          '--base-maxwidth':'100%',
-          /*Logo styles:*/
-          '--reviewsio-logo-style':'var(--logo-inverted)',
-          /*Star styles:*/
-          '--common-star-color':'#f5c538',
-          '--common-star-disabled-color':' rgba(0,0,0,0.25)',
-          '--medium-star-size':'40px',
-          '--small-star-size':'28px', /*Modal*/
-          '--x-small-star-size':'28px',
-          '--x-small-star-display':'inline-flex',
-          /*Header styles:*/
-          '--header-order':'1',
-          '--header-width':'280px',
-          '--header-bg-start-color':'#333333',
-          '--header-bg-end-color':'#333333',
-          '--header-gradient-direction':'135deg',
-          '--header-padding':'3rem',
-          '--header-border-width':'0px',
-          '--header-border-color':'rgba(0,0,0,0.1)',
-          '--header-border-radius':'0px',
-          '--header-shadow-size':'0',
-          '--header-shadow-color':'rgba(0, 0, 0, 0.05)',
-          /*Header content styles:*/
-          '--header-star-color':'#f5c538',
-          '--header-disabled-star-color':'#666666',
-          '--header-heading-text-color':'#FFFFFF',
-          '--header-heading-font-size':'18',
-          '--header-heading-font-weight':'inherit',
-          '--header-heading-line-height':'inherit',
-          '--header-heading-text-transform':'inherit',
-          '--header-subheading-text-color':'#F2F2F2',
-          '--header-subheading-font-size':'16',
-          '--header-subheading-font-weight':'300',
-          '--header-subheading-line-height':'inherit',
-          '--header-subheading-text-transform':'inherit',
-          /*Review item styles:*/
-          '--item-maximum-columns':'5',/*Must be 3 or larger*/
-          '--item-background-start-color':'#F2F2F2',
-          '--item-background-end-color':'#F2F2F2',
-          '--item-gradient-direction':'135deg',
-          '--item-padding':'1.5em',
-          '--item-border-width':'0px',
-          '--item-border-color':'rgba(0,0,0,0.1)',
-          '--item-border-radius':'0px',
-          '--item-shadow-size':'10px',
-          '--item-shadow-color':'rgba(0,0,0,0.05)',
-          /*Heading styles:*/
-          '--heading-text-color':' #0E1311',
-          '--heading-text-font-weight':' 600',
-          '--heading-text-font-family':'inherit',
-          '--heading-text-line-height':' 1.4',
-          '--heading-text-letter-spacing':'0',
-          '--heading-text-transform':'none',
-          /*Body text styles:*/
-          '--body-text-color':' #0E1311',
-          '--body-text-font-weight':'400',
-          '--body-text-font-family':' inherit',
-          '--body-text-line-height':' 1.4',
-          '--body-text-letter-spacing':'0',
-          '--body-text-transform':'none',
-          /*Scroll button styles:*/
-          '--scroll-button-icon-color': "#F2F2F2",
-          '--scroll-button-icon-size':'24px',
-          '--scroll-button-bg-color':'transparent',
-          '--scroll-button-border-width':'0px',
-          '--scroll-button-border-color':'rgba(0,0,0,0.1)',
-          '--scroll-button-border-radius':'60px',
-          '--scroll-button-shadow-size':'0px',
-          '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',
-          '--scroll-button-horizontal-position':'3px',
-          '--scroll-button-vertical-position':'0px',
-          /*Badge styles:*/
-          '--badge-icon-color':'#29766F',
-          '--badge-icon-font-size':'15px',
-          '--badge-text-color':'#29766F',
-          '--badge-text-font-size':'inherit',
-          '--badge-text-letter-spacing':'inherit',
-          '--badge-text-transform':'inherit',
-          /*Author styles:*/
-          '--author-font-size':'inherit',
-          '--author-font-weight':'inherit',
-          '--author-text-transform':'inherit',
-          /*Product photo or review photo styles:*/
-          '--photo-video-thumbnail-size':'60px',
-          '--photo-video-thumbnail-border-radius':'0px',
-          /*Popup styles:*/
-          '--popup-backdrop-color':'rgba(0,0,0,0.75)',
-          '--popup-color':'#F2F2F2',
-          '--popup-star-color':'#f5c538',
-          '--popup-disabled-star-color':'inherit',
-          '--popup-heading-text-color':'inherit',
-          '--popup-body-text-color':'inherit',
-          '--popup-badge-icon-color':'inherit',
-          '--popup-badge-icon-font-size':'19px',
-          '--popup-badge-text-color':'inherit',
-          '--popup-badge-text-font-size':'14px',
-          '--popup-border-width':'0px',
-          '--popup-border-color':'rgba(0,0,0,0.1)',
-          '--popup-border-radius':'0px',
-          '--popup-shadow-size':'0px',
-          '--popup-shadow-color':'rgba(0,0,0,0.1)',
-          '--popup-icon-color':'#0E1311',
-          /*Tooltip styles:*/
-          '--tooltip-bg-color':'#0E1311',
-          '--tooltip-text-color':'#FFFFFF',
-        },
-      }
-    );
-  }
-
-  loadReviewsIoWidgetScript();
-</script>
+</section>
 
           </div>
         

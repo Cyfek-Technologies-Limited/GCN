@@ -57,7 +57,7 @@ export async function GET(request, { params }) {
   }
 
   const markup = await readFile(join(process.cwd(), 'www.bbcmaestro.com', 'index.html'), 'utf8')
-  const page = renderNavigationPage(pathname, markup)
+  const page = renderNavigationPage(pathname, markup, url.searchParams.get('category'))
   if (page) {
     return new Response(page, {
       headers: { 'Content-Type': 'text/html; charset=utf-8', 'X-Content-Type-Options': 'nosniff' },
