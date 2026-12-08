@@ -1,0 +1,14 @@
+{
+    "name": "GCN",
+    "short_name": "GCN",
+    "icons": [
+        {
+            "src": "/gcn/logo.jpeg",
+            "sizes": "768x1024",
+            "type": "image/jpeg"
+        }
+    ],
+    "theme_color": "#ffffff",
+    "background_color": "#ffffff",
+    "display": "standalone"
+}

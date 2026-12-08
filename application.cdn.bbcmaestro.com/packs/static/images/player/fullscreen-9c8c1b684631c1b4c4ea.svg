@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 16 16" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g transform="translate(-641.000000, -328.000000)">
+            <g transform="translate(629.000000, 316.000000)">
+                <path d="M16.9981134,13 L13,13 C13,13 13,14.3390201 13,17.0170604 M27,17.0074216 L27,14.6666667 C27,13.7461921 27,13 27,13 L22.9942617,13 M22.993935,27 L27,27 C27,27 27,25.6658281 27,22.9974844 M13,23.0046517 L13,27 C13,27 14.3332215,27 16.9996644,27" stroke="#EEEEEE" stroke-width="2"></path>
+            </g>
+        </g>
+    </g>
+</svg>

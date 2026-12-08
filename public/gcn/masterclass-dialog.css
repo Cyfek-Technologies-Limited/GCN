@@ -1,0 +1,118 @@
+#gcn-masterclass-dialog {
+  width: min(100% - 2rem, 34rem);
+  max-height: calc(100% - 2rem);
+  padding: 0;
+  overflow: auto;
+  color: #fff;
+  background: #120f0a;
+  border: 1px solid #604819;
+  border-radius: 1rem;
+}
+
+#gcn-masterclass-dialog::backdrop {
+  background: rgb(0 0 0 / 75%);
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__content {
+  position: relative;
+  padding: 1.25rem;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__close {
+  position: absolute;
+  top: .75rem;
+  right: .75rem;
+  z-index: 1;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: white;
+  background: #17140f;
+  border: 1px solid #685635;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  cursor: pointer;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__media {
+  position: relative;
+  margin: 0 0 1rem;
+  overflow: hidden;
+  border-radius: .65rem;
+  background: #000;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__media img,
+#gcn-masterclass-dialog .gcn-masterclass-dialog__media video {
+  display: block;
+  width: 100%;
+  height: clamp(9rem, 30vh, 16rem);
+  object-fit: cover;
+  object-position: center 30%;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__media video {
+  position: absolute;
+  inset: 0;
+  object-fit: contain;
+}
+
+#gcn-masterclass-dialog [hidden] {
+  display: none !important;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__preview,
+#gcn-masterclass-dialog .gcn-masterclass-dialog__sale {
+  position: absolute;
+  bottom: .75rem;
+  padding: .4rem .65rem;
+  border-radius: .35rem;
+  font-weight: 700;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__sale {
+  left: .75rem;
+  color: #14100a;
+  background: #f5c538;
+  font-size: .75rem;
+  text-transform: uppercase;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__preview {
+  right: .75rem;
+  color: #fff;
+  background: #14100a;
+  border: 1px solid #685635;
+  cursor: pointer;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__instructor,
+#gcn-masterclass-dialog .gcn-masterclass-dialog__description,
+#gcn-masterclass-dialog .gcn-masterclass-dialog__old-price {
+  color: #ded6c9;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__instructor {
+  margin-bottom: .35rem;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__title {
+  margin: 0 0 .6rem;
+  color: #f5c538;
+  font-size: 1.5rem;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__price {
+  display: block;
+  color: #f5c538;
+  font-size: 1.65rem;
+}
+
+#gcn-masterclass-dialog .gcn-masterclass-dialog__enroll {
+  display: block;
+  padding: .75rem;
+  color: #14100a;
+  background: #f5c538;
+  border-radius: .5rem;
+  font-weight: 700;
+  text-align: center;
+}

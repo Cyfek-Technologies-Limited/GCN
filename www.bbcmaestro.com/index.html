@@ -1,0 +1,1435 @@
+<!DOCTYPE html><html class="no-js" lang="en"><head>
+<link rel="preconnect" href="https://www.youtube-nocookie.com">
+<link rel="preconnect" href="https://www.youtube.com">
+<link rel="preload" href="/gcn/hero-poster.webp" as="image">
+
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+<script type="text/javascript">window.NREUM||(NREUM={});NREUM.info={"beacon":"bam.nr-data.net","errorBeacon":"bam.nr-data.net","licenseKey":"NRJS-305659134d192743341","applicationID":"1035224382","transactionName":"dgwNEUJdWlgBEBxRWVgGEwRXVxldCgZWQQ==","queueTime":1,"applicationTime":72,"agent":""}</script>
+<script type="text/javascript">(window.NREUM||(NREUM={})).init={"ajax":{"deny_list":["bam.nr-data.net"]},"feature_flags":["rum_v2"]};(window.NREUM||(NREUM={})).loader_config={"licenseKey":"NRJS-305659134d192743341","applicationID":"1035224382","browserID":"1103284143"};;/*! For license information please see nr-loader-rum-1.324.1.min.js.LICENSE.txt */
+(()=>{var e={8122(e,t,r){"use strict";r.d(t,{a:()=>i});var n=r(944);function i(e,t){try{if(!e||"object"!=typeof e)return(0,n.R)(3);if(!t||"object"!=typeof t)return(0,n.R)(4);const r=Object.create(Object.getPrototypeOf(t),Object.getOwnPropertyDescriptors(t)),a=0===Object.keys(r).length?e:r;for(let s in a)if(void 0!==e[s])try{if(null===e[s]){r[s]=null;continue}Array.isArray(e[s])&&Array.isArray(t[s])?r[s]=Array.from(new Set([...e[s],...t[s]])):e[s]instanceof Map||e[s]instanceof Set||e[s]instanceof Date||e[s]instanceof RegExp?r[s]=e[s]:"object"==typeof e[s]&&null!==t[s]&&"object"==typeof t[s]?r[s]=i(e[s],t[s]):r[s]=e[s]}catch(e){r[s]||(0,n.R)(1,e)}return r}catch(e){(0,n.R)(2,e)}}},2555(e,t,r){"use strict";r.d(t,{f:()=>s});var n=r(384),i=r(8122);const a={beacon:n.NT.beacon,errorBeacon:n.NT.errorBeacon,licenseKey:void 0,applicationID:void 0,sa:void 0,queueTime:void 0,applicationTime:void 0,ttGuid:void 0,user:void 0,account:void 0,product:void 0,extra:void 0,jsAttributes:{},userAttributes:void 0,atts:void 0,transactionName:void 0,tNamePlain:void 0};function s(e){try{return!!e.licenseKey&&!!e.errorBeacon&&!!e.applicationID}catch(e){return!1}}r.d(t,["D",0,e=>(0,i.a)(e,a)])},7699(e,t,r){"use strict";var n=r(860);const i=1e6,a={[n.K7.logging]:!0,[n.K7.genericEvents]:!0,[n.K7.jserrors]:!0,[n.K7.ajax]:!0};r.d(t,["It",0,i,"KC",0,a,"qh",0,"SESSION_ERROR","zd",0,5e5])},9324(e,t,r){"use strict";r.d(t,["xv",0,"1.324.1"])},981(e,t,r){"use strict";r.d(t,["R",0,{AJAX:"AjaxRequest",PA:"PageAction",UA:"UserAction",BP:"BrowserPerformance",WS:"WebSocket",SPV:"SecurityPolicyViolation",JSE:"JavaScriptError",LOG:"Log",PVE:"PageView",PVT:"PageViewTiming",SR:"SessionReplay",ST:"SessionTrace",BI:"BrowserInteraction"}])},6154(e,t,r){"use strict";var n=r(1863);const i="undefined"!=typeof window&&!!window.document,a="undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self.navigator instanceof WorkerNavigator||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis.navigator instanceof WorkerNavigator),s=i?window:"undefined"!=typeof WorkerGlobalScope&&("undefined"!=typeof self&&self instanceof WorkerGlobalScope&&self||"undefined"!=typeof globalThis&&globalThis instanceof WorkerGlobalScope&&globalThis),o=Boolean("hidden"===s?.document?.visibilityState),c=""+s?.location,u=/iPad|iPhone|iPod/.test(s.navigator?.userAgent),d=u&&"undefined"==typeof SharedWorker,l=((()=>{const e=s.navigator?.userAgent?.match(/Firefox[/\s](\d+\.\d+)/);Array.isArray(e)&&e.length>=2&&e[1]})(),Date.now()-(0,n.t)());r.d(t,["OF",0,u,"RI",0,i,"WN",0,l,"bv",0,a,"gm",0,s,"m",0,c,"mw",0,o,"sb",0,d,"zk",0,()=>{const e=s?.performance?.getEntriesByType?.("navigation")?.[0];if(e&&e.responseStart>0&&e.responseStart<s.performance.now())return e}])},3241(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(6154);function i(e={}){try{n.gm.dispatchEvent(new CustomEvent("newrelic",{detail:e}))}catch(e){}}},1687(e,t,r){"use strict";r.d(t,{Ak:()=>o,Ze:()=>u,x3:()=>c});var n=r(3241),i=r(3606),a=r(860),s=r(2646);function o(e,t){if(!e)return;const r={staged:!1,priority:a.P3[t]||0};e.runtime.drainRegistry.get(t)||e.runtime.drainRegistry.set(t,r)}function c(e,t){if(!e)return;const r=e.runtime.drainRegistry;r&&(r.get(t)&&r.delete(t),l(e,t,!1),r.size&&d(e))}function u(e,t="feature",r=!1){if(e){if(!e.runtime.drainRegistry.get(t)||r)return l(e,t);e.runtime.drainRegistry.get(t).staged=!0,d(e)}}function d(e){if(!e)return;const t=Array.from(e.runtime.drainRegistry);t.every(([e,t])=>t.staged)&&(t.sort((e,t)=>e[1].priority-t[1].priority),t.forEach(([t])=>{e.runtime.drainRegistry.delete(t),l(e,t)}))}function l(e,t,r=!0){if(!e)return;const a=e.ee,o=i.i.handlers;if(a&&!a.aborted&&a.backlog&&o){if((0,n.W)({type:"lifecycle",name:"drain",feature:t}),r){const e=a.backlog[t],r=o[t];if(r){for(let t=0;e&&t<e.length;++t)f(e[t],r);Object.entries(r).forEach(([e,t])=>{Object.values(t||{}).forEach(t=>{t[0]?.on&&t[0].context()instanceof s.y&&!t[0].listeners(e).includes(t[1])&&t[0].on(e,t[1])})})}}a.isolatedBacklog||delete o[t],a.backlog[t]=null,a.emit("drain-"+t,[])}}function f(e,t){var r=e[1];Object.values(t[r]||{}).forEach(t=>{var r=e[0];if(t[0]===r){var n=t[1],i=e[3],a=e[2];n.apply(i,a)}})}},7836(e,t,r){"use strict";var n=r(384),i=r(8990),a=r(2646),s=r(5607);const o="nr@context:".concat(s.W),c=function e(t,r){var n={},s={},d={},l=!1;try{l=16===r.length&&u.initializedAgents?.[r]?.runtime.isolatedBacklog}catch(e){}var f={on:p,addEventListener:p,removeEventListener:function(e,t){var r=n[e];if(!r)return;for(var i=0;i<r.length;i++)r[i]===t&&r.splice(i,1)},emit:function(e,r,n,i,a){!1!==a&&(a=!0);if(c.aborted&&!i)return;t&&a&&t.emit(e,r,n);var o=g(n);m(e).forEach(e=>{e.apply(o,r)});var u=v()[s[e]];u&&u.push([f,e,r,o]);return o},get:h,listeners:m,context:g,buffer:function(e,t){const r=v();if(t=t||"feature",f.aborted)return;Object.entries(e||{}).forEach(([e,n])=>{s[n]=t,t in r||(r[t]=[])})},abort:function(){f._aborted=!0,Object.keys(f.backlog).forEach(e=>{delete f.backlog[e]})},isBuffering:function(e){return!!v()[s[e]]},debugId:r,backlog:l?{}:t&&"object"==typeof t.backlog?t.backlog:{},isolatedBacklog:l};return Object.defineProperty(f,"aborted",{get:()=>{let e=f._aborted||!1;return e||(t&&(e=t.aborted),e)}}),f;function g(e){return e&&e instanceof a.y?e:e?(0,i.I)(e,o,()=>new a.y(o)):new a.y(o)}function p(e,t){n[e]=m(e).concat(t)}function m(e){return n[e]||[]}function h(t){return d[t]=d[t]||e(f,t)}function v(){return f.backlog}}(void 0,"globalEE"),u=(0,n.Zm)();u.ee||(u.ee=c),r.d(t,["P",0,o,"ee",0,c])},2646(e,t,r){"use strict";r.d(t,{y:()=>n});class n{constructor(e){this.contextId=e}}},9908(e,t,r){"use strict";r.d(t,{d:()=>n,p:()=>i});var n=r(7836).ee.get("handle");function i(e,t,r,i,a){a?(a.buffer([e],i),a.emit(e,t,r)):(n.buffer([e],i),n.emit(e,t,r))}},3606(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(9908);a.on=s;var i=a.handlers={};function a(e,t,r,a){s(a||n.d,i,e,t,r)}function s(e,t,r,i,a){a||(a="feature"),e||(e=n.d);var s=t[a]=t[a]||{};(s[r]=s[r]||[]).push([e,i])}},3878(e,t,r){"use strict";function n(e,t){return{capture:e,passive:!1,signal:t}}function i(e,t,r=!1,i){window.addEventListener(e,t,n(r,i))}function a(e,t,r=!1,i){document.addEventListener(e,t,n(r,i))}r.d(t,{DD:()=>a,jT:()=>n,sp:()=>i})},5607(e,t,r){"use strict";const n=(0,r(9566).bz)();r.d(t,["W",0,n])},9566(e,t,r){"use strict";r.d(t,{LA:()=>s,bz:()=>a});var n=r(6154);function i(e,t){return e?15&e[t]:16*Math.random()|0}function a(){const e=n.gm?.crypto||n.gm?.msCrypto;let t,r=0;return e&&e.getRandomValues&&(t=e.getRandomValues(new Uint8Array(30))),"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".split("").map(e=>"x"===e?i(t,r++).toString(16):"y"===e?(3&i()|8).toString(16):e).join("")}function s(e){const t=n.gm?.crypto||n.gm?.msCrypto;let r,a=0;t&&t.getRandomValues&&(r=t.getRandomValues(new Uint8Array(e)));const s=[];for(var o=0;o<e;o++)s.push(i(r,a++).toString(16));return s.join("")}},2614(e,t,r){"use strict";r.d(t,["BB",0,18e5,"Wt",0,"NRBA_SESSION::","iL",0,{SAME_TAB:"same-tab",CROSS_TAB:"cross-tab"},"tS",0,{STARTED:"session-started",PAUSE:"session-pause",RESET:"session-reset",RESUME:"session-resume",UPDATE:"session-update"},"wk",0,144e5])},1863(e,t,r){"use strict";function n(){return Math.floor(performance.now())}r.d(t,{t:()=>n})},944(e,t,r){"use strict";r.d(t,{R:()=>i});var n=r(3241);function i(e,t){"function"==typeof console.debug&&(console.debug("New Relic Warning: https://github.com/newrelic/newrelic-browser-agent/blob/main/docs/warning-codes.md#".concat(e),t),(0,n.W)({drained:null,type:"data",name:"warn",feature:"warn",data:{code:e,secondary:t}}))}},8990(e,t,r){"use strict";r.d(t,{I:()=>i});var n=Object.prototype.hasOwnProperty;function i(e,t,r){if(n.call(e,t))return e[t];var i=r();if(Object.defineProperty&&Object.keys)try{return Object.defineProperty(e,t,{value:i,writable:!0,enumerable:!1}),i}catch(e){}return e[t]=i,i}},6389(e,t,r){"use strict";function n(e,t=500,r={}){const n=r?.leading||!1;let i;return(...r)=>{n&&void 0===i&&(e.apply(this,r),i=setTimeout(()=>{i=clearTimeout(i)},t)),n||(clearTimeout(i),i=setTimeout(()=>{e.apply(this,r)},t))}}function i(e){let t=!1;return(...r)=>{t||(t=!0,e.apply(this,r))}}r.d(t,{J:()=>i,s:()=>n})},1910(e,t,r){"use strict";r.d(t,{i:()=>a});var n=r(944);const i=new Map;function a(...e){return e.every(e=>{if(i.has(e))return i.get(e);const t="function"==typeof e?e.toString():"",r=t.includes("[native code]"),a=t.includes("nrWrapper");return r||a||(0,n.R)(64,e?.name||t),i.set(e,r),r})}},5289(e,t,r){"use strict";r.d(t,{GG:()=>s,Qr:()=>c,sB:()=>o});var n=r(3878),i=r(6389);function a(){return"undefined"==typeof document||"complete"===document.readyState}function s(e,t){if(a())return e();const r=(0,i.J)(e),s=setInterval(()=>{a()&&(clearInterval(s),r())},500);(0,n.sp)("load",r,t)}function o(e){if(a())return e();(0,n.DD)("DOMContentLoaded",e)}function c(e){if(a())return e();(0,n.sp)("popstate",e)}},384(e,t,r){"use strict";r.d(t,{Zm:()=>c,bQ:()=>d,dV:()=>u,pV:()=>l});var n=r(6154),i=r(1863),a=r(944),s=r(1910);const o={beacon:"bam.nr-data.net",errorBeacon:"bam.nr-data.net"};function c(){return n.gm.NREUM||(n.gm.NREUM={}),void 0===n.gm.newrelic&&(n.gm.newrelic=n.gm.NREUM),n.gm.NREUM}function u(){let e=c();return e.o||(e.o={ST:n.gm.setTimeout,SI:n.gm.setImmediate||n.gm.setInterval,CT:n.gm.clearTimeout,XHR:n.gm.XMLHttpRequest,REQ:n.gm.Request,EV:n.gm.Event,PR:n.gm.Promise,MO:n.gm.MutationObserver,FETCH:n.gm.fetch,WS:n.gm.WebSocket},(0,s.i)(...Object.values(e.o))),e}function d(e,t){let r=c();r.initializedAgents??={},t.initializedAt={ms:(0,i.t)(),date:new Date},r.initializedAgents[e]=t,2===Object.keys(r.initializedAgents).length&&(0,a.R)(69)}function l(){return function(){let e=c();const t=e.info||{};e.info={beacon:o.beacon,errorBeacon:o.errorBeacon,...t}}(),function(){let e=c();const t=e.init||{};e.init={...t}}(),u(),function(){let e=c();const t=e.loader_config||{};e.loader_config={...t}}(),c()}r.d(t,["NT",0,o])},2843(e,t,r){"use strict";r.d(t,{G:()=>a,u:()=>i});var n=r(3878);function i(e,t=!1,r,i){(0,n.DD)("visibilitychange",function(){if(t)return void("hidden"===document.visibilityState&&e());e(document.visibilityState)},r,i)}function a(e,t,r){(0,n.sp)("pagehide",e,t,r)}},9300(e,t,r){"use strict";r(860).K7.ajax;r.d(t,["mo",0,{NONE:"none",FAILURES:"failures",ALL:"all"}])},3969(e,t,r){"use strict";const n=r(860).K7.metrics;r.d(t,["TZ",0,n,"XG",0,"storeEventMetrics","xV",0,"storeSupportabilityMetrics"])},6630(e,t,r){"use strict";const n=r(860).K7.pageViewEvent;r.d(t,["T",0,n])},782(e,t,r){"use strict";const n=r(860).K7.pageViewTiming;r.d(t,["T",0,n])},4234(e,t,r){"use strict";r.d(t,{W:()=>i});var n=r(1687);class i{constructor(e,t){this.agentRef=e,this.ee=e?.ee,this.featureName=t,this.blocked=!1}deregisterDrain(){(0,n.x3)(this.agentRef,this.featureName)}}},7767(e,t,r){"use strict";var n=r(6154);r.d(t,["V",0,e=>n.RI&&!0===e?.privacy.cookies_enabled])},8362(e,t,r){"use strict";r.d(t,{d:()=>a});var n=r(9566),i=r(1741);class a extends i.W{agentIdentifier=(0,n.LA)(16)}},1741(e,t,r){"use strict";r.d(t,{W:()=>a});var n=r(944),i=r(4261);class a{#e(e,...t){if(this[e]!==a.prototype[e])return this[e](...t);(0,n.R)(35,e)}addPageAction(e,t){return this.#e(i.hG,e,t)}register(e){return this.#e(i.eY,e)}recordCustomEvent(e,t){return this.#e(i.fF,e,t)}setPageViewName(e,t){return this.#e(i.Fw,e,t)}setCustomAttribute(e,t,r){return this.#e(i.cD,e,t,r)}noticeError(e,t){return this.#e(i.o5,e,t)}setUserId(e,t=!1){return this.#e(i.Dl,e,t)}setApplicationVersion(e){return this.#e(i.nb,e)}setErrorHandler(e){return this.#e(i.bt,e)}addRelease(e,t){return this.#e(i.k6,e,t)}log(e,t){return this.#e("log",e,t)}start(){return this.#e("start")}finished(e){return this.#e(i.BL,e)}recordReplay(){return this.#e(i.CH)}pauseReplay(){return this.#e(i.Tb)}addToTrace(e){return this.#e(i.U2,e)}setCurrentRouteName(e){return this.#e(i.PA,e)}interaction(e){return this.#e(i.dT,e)}wrapLogger(e,t,r){return this.#e(i.Wb,e,t,r)}measure(e,t){return this.#e(i.V1,e,t)}consent(e){return this.#e(i.Pv,e)}}},4261(e,t,r){"use strict";r.d(t,["BL",0,"finished","CH",0,"recordReplay","Dl",0,"setUserId","Fw",0,"setPageViewName","PA",0,"setCurrentRouteName","Pv",0,"consent","Tb",0,"pauseReplay","U2",0,"addToTrace","V1",0,"measure","Wb",0,"wrapLogger","bt",0,"setErrorHandler","cD",0,"setCustomAttribute","dT",0,"interaction","eY",0,"register","fF",0,"recordCustomEvent","hG",0,"addPageAction","k6",0,"addRelease","nb",0,"setApplicationVersion","o5",0,"noticeError"])},1738(e,t,r){"use strict";r.d(t,{U:()=>l,Y:()=>d});var n=r(3241),i=r(9908),a=r(1863),s=r(944),o=r(3969),c=r(8362),u=r(860);function d(e,t,r,a){const d=a||r;!d||d[e]&&d[e]!==c.d.prototype[e]||(d[e]=function(){(0,i.p)(o.xV,["API/"+e+"/called"],void 0,u.K7.metrics,r.ee),(0,n.W)({drained:!!r.runtime?.activatedFeatures,type:"data",name:"api",feature:"api-"+e,data:{}});try{return t.apply(this,arguments)}catch(e){(0,s.R)(23,e)}})}function l(e,t,r,n,s){const o=e.info;null===r?delete o.jsAttributes[t]:o.jsAttributes[t]=r,(s||null===r)&&(0,i.p)("api-"+n,[(0,a.t)(),t,r],void 0,"session",e.ee)}},8374(e,t,r){r.nc=(()=>{try{return document?.currentScript?.nonce}catch(e){}return""})()},860(e,t,r){"use strict";const n="events",i="jserrors",a="browser/blobs",s="browser/logs",o={ajax:"ajax",genericEvents:"generic_events",jserrors:i,logging:"logging",metrics:"metrics",pageAction:"page_action",pageViewEvent:"page_view_event",pageViewTiming:"page_view_timing",sessionReplay:"session_replay",sessionTrace:"session_trace",softNav:"soft_navigations"},c={[o.pageViewEvent]:1,[o.pageViewTiming]:2,[o.metrics]:3,[o.jserrors]:4,[o.softNav]:5,[o.ajax]:6,[o.sessionTrace]:7,[o.sessionReplay]:8,[o.logging]:9,[o.genericEvents]:10},u={[o.pageViewEvent]:"rum",[o.pageViewTiming]:n,[o.ajax]:n,[o.softNav]:n,[o.metrics]:i,[o.jserrors]:i,[o.sessionTrace]:a,[o.sessionReplay]:a,[o.logging]:s,[o.genericEvents]:"ins"};r.d(t,["$J",0,u,"K7",0,o,"P3",0,c,"XX",0,i,"Yy",0,s,"df",0,a,"hg",0,"connect"])}};const t={};function r(n){const i=t[n];if(void 0!==i)return i.exports;const a=t[n]={exports:{}};return e[n](a,a.exports,r),a.exports}r.m=e,r.d=(e,t)=>{if(Array.isArray(t))for(var n=0;n<t.length;){var i=t[n++],a=t[n++];r.o(e,i)?0===a&&n++:0===a?Object.defineProperty(e,i,{enumerable:!0,value:t[n++]}):Object.defineProperty(e,i,{enumerable:!0,get:a})}else for(var i in t)r.o(t,i)&&!r.o(e,i)&&Object.defineProperty(e,i,{enumerable:!0,get:t[i]})},r.f={},r.e=e=>Promise.all(Object.keys(r.f).reduce((t,n)=>(r.f[n](e,t),t),[])),r.u=e=>"nr-rum-1.324.1.min.js",r.o=(e,t)=>Object.prototype.hasOwnProperty.call(e,t),(()=>{const e={},t="NRBA-1.324.1.PROD:";r.l=(n,i,a,s)=>{if(e[n])return void e[n].push(i);let o,c;if(void 0!==a){const e=document.getElementsByTagName("script");for(var u=0;u<e.length;u++){const r=e[u];if(r.getAttribute("src")==n||r.getAttribute("data-webpack")==t+a){o=r;break}}}if(!o){c=!0;var d={296:"sha512-zuv39xzZ8AH/HwpVrtkixvcBuOFo2ydcFzMtXjx+3Iwr5g++inX+6YDH7J/8fOCAtBetz8aDyaYCRkGy2nnG/w=="};o=document.createElement("script"),o.charset="utf-8",r.nc&&o.setAttribute("nonce",r.nc),o.setAttribute("data-webpack",t+a),o.src=n,0!==o.src.indexOf(window.location.origin+"/")&&(o.crossOrigin="anonymous"),d[s]&&(o.integrity=d[s])}e[n]=[i];const l=(t,r)=>{o.onerror=o.onload=null,clearTimeout(f);const i=e[n];if(delete e[n],o.parentNode?.removeChild(o),i?.forEach(e=>e(r)),t)return t(r)},f=setTimeout(l.bind(null,void 0,{type:"timeout",target:o}),12e4);o.onerror=l.bind(null,o.onerror),o.onload=l.bind(null,o.onload),c&&document.head.appendChild(o)}})(),r.r=e=>{Symbol.toStringTag&&Object.defineProperty(e,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(e,"__esModule",{value:!0})},r.p="https://js-agent.newrelic.com/",(()=>{const e={374:0,840:0};r.f.j=(t,n)=>{let i=r.o(e,t)?e[t]:void 0;if(0!==i)if(i)n.push(i[2]);else{const a=new Promise((r,n)=>i=e[t]=[r,n]);n.push(i[2]=a);const s=r.p+r.u(t),o=new Error,c=n=>{if(r.o(e,t)&&(i=e[t],0!==i&&(e[t]=void 0),i)){const e=n&&("load"===n.type?"missing":n.type),r=n&&n.target&&n.target.src;o.message="Loading chunk "+t+" failed: ("+e+": "+r+")",o.name="ChunkLoadError",o.type=e,o.request=r,i[1](o)}};r.l(s,c,"chunk-"+t,t)}};const t=(t,n)=>{let[i,a,s]=n;var o,c,u=0;if(i.some(t=>0!==e[t])){for(o in a)r.o(a,o)&&(r.m[o]=a[o]);if(s)s(r)}for(t&&t(n);u<i.length;u++)c=i[u],r.o(e,c)&&e[c]&&e[c][0](),e[c]=0},n=self["webpackChunk:NRBA-1.324.1.PROD"]=self["webpackChunk:NRBA-1.324.1.PROD"]||[];n.forEach(t.bind(null,0)),n.push=t.bind(null,n.push.bind(n))})(),(()=>{"use strict";r(8374);var e=r(8362),t=r(860);const n=Object.values(t.K7);var i=r(384),a=r(1741);var s=r(2555),o=r(981);t.K7.genericEvents,o.R.PA,o.R.UA,o.R.BP;const c={RESOURCES:"experimental.resources",REGISTER:"register"};var u=r(9300);const d=e=>{if(!e||"string"!=typeof e)return!1;try{document.createDocumentFragment().querySelector(e)}catch{return!1}return!0};var l=r(2614),f=r(944),g=r(8122);const p="[data-nr-mask]",m=e=>(0,g.a)(e,(()=>{const e={feature_flags:[],experimental:{register:!1,resources:!1,iframe_bridge:!1,iframe_domains:[]},mask_selector:"*",block_selector:"[data-nr-block]",mask_input_options:{color:!1,date:!1,"datetime-local":!1,email:!1,month:!1,number:!1,range:!1,search:!1,tel:!1,text:!1,time:!1,url:!1,week:!1,textarea:!1,select:!1,password:!0}};return{ajax:{deny_list:void 0,block_internal:!0,enabled:!0,autoStart:!0,capture_payloads:u.mo.NONE},api:{register:{get enabled(){return e.feature_flags.includes(c.REGISTER)||e.experimental.register},set enabled(t){e.experimental.register=t},duplicate_data_to_container:!1,get allow_iframe_bridge(){return e.feature_flags.includes(c.IFRAME_BRIDGE)||e.experimental.iframe_bridge},set allow_iframe_bridge(t){e.experimental.iframe_bridge=t},get iframe_domains(){return e.experimental.iframe_domains},set iframe_domains(t){Array.isArray(t)?e.experimental.iframe_domains=t:(0,f.R)(1,t)}}},browser_consent_mode:{enabled:!1},distributed_tracing:{enabled:void 0,exclude_newrelic_header:void 0,cors_use_newrelic_header:void 0,cors_use_tracecontext_headers:void 0,allowed_origins:void 0},get feature_flags(){return e.feature_flags},set feature_flags(t){e.feature_flags=t},generic_events:{enabled:!0,autoStart:!0},harvest:{interval:30},jserrors:{enabled:!0,autoStart:!0},logging:{enabled:!0,autoStart:!0},metrics:{enabled:!0,autoStart:!0},obfuscate:void 0,page_action:{enabled:!0},page_view_event:{enabled:!0,autoStart:!0},page_view_timing:{enabled:!0,autoStart:!0},performance:{capture_marks:!1,capture_measures:!1,capture_detail:!0,resources:{get enabled(){return e.feature_flags.includes(c.RESOURCES)||e.experimental.resources},set enabled(t){e.experimental.resources=t},asset_types:[],first_party_domains:[],ignore_newrelic:!0}},privacy:{cookies_enabled:!0},proxy:{assets:void 0,beacon:void 0},session:{expiresMs:l.wk,inactiveMs:l.BB},session_replay:{autoStart:!0,enabled:!1,preload:!1,collect_fonts:!1,inline_images:!1,fix_stylesheets:!0,mask_all_inputs:!0,get mask_text_selector(){return e.mask_selector},set mask_text_selector(t){d(t)?e.mask_selector="".concat(t,",").concat(p):""===t||null===t?e.mask_selector=p:(0,f.R)(5,t)},get block_class(){return"nr-block"},get ignore_class(){return"nr-ignore"},get mask_text_class(){return"nr-mask"},get block_selector(){return e.block_selector},set block_selector(t){d(t)?e.block_selector+=",".concat(t):""!==t&&(0,f.R)(6,t)},get mask_input_options(){return e.mask_input_options},set mask_input_options(t){t&&"object"==typeof t?e.mask_input_options={...t,password:!0}:(0,f.R)(7,t)}},session_trace:{enabled:!0,autoStart:!0},soft_navigations:{enabled:!0,autoStart:!0},ssl:void 0,user_actions:{enabled:!0,elementAttributes:["id","className","tagName","type"]},web_sockets:{enabled:!1}}})());var h=r(6154),v=r(9324);let b=0;const y={buildEnv:"PROD",distMethod:"CDN",version:v.xv,originTime:h.WN},_={consented:!1},w={activatedFeatures:void 0,appMetadata:{},configured:!1,get consented(){return this.session?.state?.consent||_.consented},set consented(e){_.consented=e},customTransaction:void 0,denyList:[],disabled:!1,drainRegistry:new Map,connector:void 0,harvester:void 0,v2Target:void 0,isolatedBacklog:!1,isRecording:!1,loaderType:void 0,maxBytes:3e4,obfuscator:void 0,onerror:void 0,ptid:void 0,releaseIds:{},session:void 0,timeKeeper:void 0,registeredEntities:[],jsAttributesMetadata:{bytes:0},get harvestCount(){return++b},listeningForIframeMessages:!1},R="BA";var A=r(7836),x=r(3241);const E={accountID:void 0,trustKey:void 0,agentID:void 0,licenseKey:void 0,applicationID:void 0,xpid:void 0};var S=r(9908);const k="newrelic-iframe-";function T(e,t={},n,o){let{init:c,info:u,loader_config:d,runtime:l={},exposed:f=!0}=t;if(!u){const e=(0,i.pV)();c=e.init,u=e.info,d=e.loader_config}var p;e.init=m(c||{}),e.loader_config=(p=d||{},(0,g.a)(p,E)),u.jsAttributes??={},h.bv&&(u.jsAttributes.isWorker=!0),e.info=(0,s.D)(u);const v=e.init;e.runtime??=(e=>{const t=(0,g.a)(e,w),r=Object.keys(y).reduce((e,t)=>(e[t]={value:y[t],writable:!1,configurable:!0,enumerable:!0},e),{});return Object.defineProperties(t,r)})(l),e.runtime.v2Target??={type:R,instance:e.agentIdentifier,get id(){return e.runtime.appMetadata?.agents?.[0]?.entityGuid},get attributes(){return{"entity.guid":this.id,appId:e.info.applicationID}}},v.proxy.assets&&(e=>{const t=e.startsWith("http");e+="/",r.p=t?e:"https://"+e})(v.proxy.assets),e.runtime.configured||(Object.defineProperty(e,"beacons",{get:()=>[e.info.beacon,e.info.errorBeacon,e.init.proxy.assets,e.init.proxy.beacon].filter(Boolean)}),Object.defineProperty(e.runtime,"denyList",{get:()=>[...e.init.ajax.deny_list||[],...e.init.ajax.block_internal?e.beacons:[]]}),e.runtime.ptid=e.agentIdentifier,function(e){const t=(0,i.pV)();Object.getOwnPropertyNames(a.W.prototype).forEach(r=>{const n=a.W.prototype[r];if("function"!=typeof n||"constructor"===n)return;let i=t[r];e[r]&&!1!==e.exposed&&"micro-agent"!==e.runtime?.loaderType&&(t[r]=(...t)=>{const n=e[r](...t);return i?i(...t):n})})}(e),e.runtime.loaderType=n,e.ee=A.ee.get(e.agentIdentifier),e.exposed=f,(0,x.W)({drained:!!e.runtime.activatedFeatures,type:"lifecycle",name:"initialize",feature:void 0,data:e.config}),e.init.api.register.allow_iframe_bridge&&h.gm.addEventListener("message",t=>{"string"==typeof t.data?.type&&t.data.type.startsWith(k)&&(0,S.p)("iframe-message",[t],void 0,"IFRAME",e.ee)}),e.runtime.configured=!0)}var j=r(1863),P=r(4261),N=r(1738);var O=r(1687),M=r(4234),I=r(5289),D=r(7767);function V(e){return!!(0,i.dV)().o.MO&&(0,D.V)(e)&&!0===e?.session_trace.enabled}var W=r(6389),B=r(7699);const C=new WeakSet,K=new WeakMap;class U extends M.W{constructor(e,t){super(e,t),this.abortHandler=void 0,this.featAggregate=void 0,this.loadedSuccessfully=void 0,this.onAggregateImported=new Promise(e=>{this.loadedSuccessfully=e}),this.deferred=Promise.resolve(),!1===e.init[this.featureName].autoStart?this.deferred=new Promise((t,r)=>{this.ee.on("manual-start-all",(0,W.J)(()=>{(0,O.Ak)(e,this.featureName),t()}))}):(0,O.Ak)(e,t)}importAggregator(e,t,n={}){if(this.featAggregate)return;const i=async()=>{if(await this.deferred,this.#t(e),!(0,s.f)(e.info))return(0,f.R)(43),e.ee.abort(),void this.loadedSuccessfully(!1);try{await async function(e,t,n){if(K.has(e))return K.get(e);const i=(async()=>{if((0,D.V)(e.init))try{const{setupAgentSession:t}=await r.e(296).then(r.bind(r,1768));t(e)}catch(e){(0,f.R)(20,e),t.emit("internal-error",[e]),(0,S.p)(B.qh,[e],void 0,n,t)}if(e.init.api.register.allow_iframe_bridge)try{const{setupIframeMFEMessageListener:t}=await Promise.resolve().then(function(){const e=new Error("Cannot find module '../../loaders/configure/iframe-message-handler'");throw e.code="MODULE_NOT_FOUND",e});t(e)}catch(e){(0,f.R)(23,e)}const[{Connector:i},{Harvester:a}]=await Promise.all([r.e(296).then(r.bind(r,6589)),r.e(296).then(r.bind(r,5237))]);e.runtime.connector=new i(e),e.runtime.harvester=new a(e);const s=Object.values(e.features).filter(t=>e.runtime.drainRegistry.has(t.featureName));Promise.all(s.map(e=>e.onAggregateImported)).then(()=>e.runtime.harvester.startTimer())})();K.set(e,i),await i}(e,this.ee,this.featureName)}catch(e){return(0,f.R)(79,e),this.ee.abort(),void this.loadedSuccessfully(!1)}try{if(!this.#r(this.featureName,e.runtime.session,e.init))return this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName),void this.loadedSuccessfully(!1);const{Aggregate:r}=await t();this.featAggregate=new r(e,n),e.runtime.harvester.initializedAggregates.push(this.featAggregate),this.loadedSuccessfully(!0)}catch(e){(0,f.R)(34,e),this.abortHandler?.(),(0,O.Ze)(this.agentRef,this.featureName,!0),this.loadedSuccessfully(!1)}};h.RI?(0,I.GG)(()=>i(),!0):i()}#r(e,r,n){if(this.blocked)return!1;switch(e){case t.K7.sessionReplay:return V(n)&&!!r;case t.K7.sessionTrace:return!!r;default:return!0}}#t(e){if(!C.has(e)&&(C.add(e),!(0,s.f)(e.info))){const t=(0,i.pV)();let r={...t.info?.jsAttributes};try{r={...r,...e.info?.jsAttributes}}catch(e){}T(e,{...t,info:{...t.info,jsAttributes:r},runtime:e.runtime},e.runtime.loaderType)}}}var L=r(6630);class F extends U{static featureName=L.T;constructor(e){var t;super(e,L.T),this.setupInspectionEvents(),t=e,(0,N.Y)(P.Fw,function(e,r){"string"==typeof e&&("/"!==e.charAt(0)&&(e="/"+e),t.runtime.customTransaction=(r||"http://custom.transaction")+e,(0,S.p)("api-"+P.Fw,[(0,j.t)()],void 0,void 0,t.ee))},t),this.importAggregator(e,()=>e.init.feature_flags.includes("rum_v2")?r.e(296).then(r.bind(r,908)):r.e(296).then(r.bind(r,7927)))}setupInspectionEvents(){const e=(e,t)=>{e&&(0,x.W)({timeStamp:e.timeStamp,loaded:"complete"===e.target.readyState,type:"window",name:t,data:e.target.location+""})};(0,I.sB)(t=>{e(t,"DOMContentLoaded")}),(0,I.GG)(t=>{e(t,"load")}),(0,I.Qr)(t=>{e(t,"navigate")}),this.ee.on(l.tS.UPDATE,(e,t)=>{(0,x.W)({type:"lifecycle",name:"session",data:t})})}}class G extends e.d{constructor(e){var t;(super(),h.gm)?(this.features={},(0,i.bQ)(this.agentIdentifier,this),this.desiredFeatures=new Set(e.features||[]),this.desiredFeatures.add(F),T(this,e,e.loaderType||"agent"),t=this,(0,N.Y)(P.cD,function(e,r,n=!1){if("string"==typeof e){if(["string","number","boolean"].includes(typeof r)||null===r)return(0,N.U)(t,e,r,P.cD,n);(0,f.R)(40,typeof r)}else(0,f.R)(39,typeof e)},t),function(e){(0,N.Y)(P.Dl,function(t,r=!1){if("string"!=typeof t&&null!==t)return void(0,f.R)(41,typeof t);const n=e.info.jsAttributes["enduser.id"];r&&null!=n&&n!==t?(0,S.p)("api-setUserIdAndResetSession",[t],void 0,"session",e.ee):(0,N.U)(e,"enduser.id",t,P.Dl,!0)},e)}(this),function(e){(0,N.Y)(P.nb,function(t){if("string"==typeof t||null===t)return(0,N.U)(e,"application.version",t,P.nb,!1);(0,f.R)(42,typeof t)},e)}(this),function(e){(0,N.Y)("start",function(){e.ee.emit("manual-start-all")},e)}(this),function(e){(0,N.Y)(P.Pv,function(t=!0){if("boolean"==typeof t){if((0,S.p)("api-"+P.Pv,[t],void 0,"session",e.ee),e.runtime.consented=t,t){const t=e.features.page_view_event;t.onAggregateImported.then(e=>{const r=t.featAggregate;e&&!r.sentRum&&r.sendRum?.()})}}else(0,f.R)(65,typeof t)},e)}(this),this.run()):(0,f.R)(21)}get config(){return{info:this.info,init:this.init,loader_config:this.loader_config,runtime:this.runtime}}get api(){return this}run(){try{const e=function(e){const t={};return n.forEach(r=>{t[r]=!!e[r]?.enabled}),t}(this.init),r=[...this.desiredFeatures],i=this.init.feature_flags.includes("rum_v2");r.sort((e,r)=>t.P3[e.featureName]-t.P3[r.featureName]),r.forEach(r=>{if(!e[r.featureName]&&(i||r.featureName!==t.K7.pageViewEvent))return;const n=function(e){switch(e){case t.K7.ajax:return[t.K7.jserrors];case t.K7.sessionTrace:return[t.K7.ajax,t.K7.pageViewEvent];case t.K7.sessionReplay:return[t.K7.sessionTrace];case t.K7.pageViewTiming:return[t.K7.pageViewEvent];default:return[]}}(r.featureName).filter(e=>!(e in this.features));n.length>0&&(0,f.R)(36,{targetFeature:r.featureName,missingDependencies:n}),this.features[r.featureName]=new r(this)})}catch(e){(0,f.R)(22,e);for(const e in this.features)this.features[e].abortHandler?.();const t=(0,i.Zm)();delete t.initializedAgents[this.agentIdentifier]?.features,delete this.sharedAggregator;return t.ee.get(this.agentIdentifier).abort(),!1}}}var H=r(2843),z=r(782);class Y extends U{static featureName=z.T;constructor(e){super(e,z.T),h.RI&&((0,H.u)(()=>(0,S.p)("docHidden",[(0,j.t)()],void 0,z.T,this.ee),!0),(0,H.G)(()=>(0,S.p)("winPagehide",[(0,j.t)()],void 0,z.T,this.ee)),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9981))))}}var Z=r(3969);class q extends U{static featureName=Z.TZ;constructor(e){super(e,Z.TZ),this.importAggregator(e,()=>r.e(296).then(r.bind(r,9623)))}}new G({features:[F,Y,q],loaderType:"lite"})})()})();</script>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport">
+<meta content="gul1dxw4ttf8hdqhtcztfsx546z8vh" name="facebook-domain-verification">
+<meta name="deployed-version" content="8b5141279fbe025660df79fe5d2736f4ec5b90b9">
+<meta content="NL" name="country">
+<meta content="EUR" name="currency">
+<meta content="129.00" name="subscription-full-price">
+<title>Home | Online Courses | GCN</title>
+<meta name="description" content="Let the greatest be your teacher, with world-class video courses from some of the world's best. Ready for inspiration? Explore our online courses now.">
+<meta name="keywords" content="bbc,video,learning,classes">
+<link rel="image_src" href="/gcn/logo.jpeg">
+<meta property="og:image" content="/assets.cdn.bbcmaestro.com/75QDmp8XHvY1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Home | Online Courses ">
+<meta name="twitter:description" content="Let the greatest be your teacher, with world-class video courses from some of the world's best. Ready for inspiration? Explore our online courses now.">
+<meta name="twitter:image" content="/assets.cdn.bbcmaestro.com/75QDmp8XHvY1.jpg">
+<link rel="stylesheet" href="/application.cdn.bbcmaestro.com/packs/css/4dXVg4NDVr9d.css" media="all" data-turbo-track="reload">
+<script data-cookieconsent="ignore">
+  window.dataLayer = window.dataLayer || [];
+  function gtag() {
+    dataLayer.push(arguments);
+  }
+  gtag("consent", "default", {
+    ad_personalization: "denied",
+    ad_storage: "denied",
+    ad_user_data: "denied",
+    analytics_storage: "denied",
+    functionality_storage: "denied",
+    personalization_storage: "denied",
+    security_storage: "granted",
+    wait_for_update: 500,
+  });
+  gtag("set", "ads_data_redaction", true);
+  gtag("set", "url_passthrough", false);
+</script>
+
+<script async="" data-cbid="67cbef5e-bc70-462c-945a-eef53057b7ec" id="Cookiebot" src="/consent.cookiebot.com/he0VDTAJzrrB.js" type="text/javascript"></script>
+  <script>
+    !function(){
+      var analytics=window.analytics=window.analytics||[];
+
+      window.segmentCategoryAllowed = function(category) {
+        var match = document.cookie.match(/(?:^|; )CookieConsent=([^;]*)/);
+        if (!match) return false;
+
+        var raw;
+        try {
+          raw = decodeURIComponent(match[1]);
+        } catch (e) {
+          return false;
+        }
+
+        if (raw === "" || raw === "0") return false;
+        if (raw === "-1") return true;
+        return new RegExp('(?:^|[,{])\\s*"?' + category + '"?\\s*:\\s*"?true"?\\b').test(raw);
+      };
+
+      window.segmentStatisticsConsented = function() {
+        return window.segmentCategoryAllowed("statistics");
+      };
+
+      var anonymousId = "6a633687-715e-43ec-bd19-d2a3e54a89e4";
+
+      window.segmentBoot = function() {
+        if (window.segmentBooted) return;
+        if (!window.segmentCategoryAllowed("statistics") && !window.segmentCategoryAllowed("marketing")) return;
+
+        window.segmentBooted = true;
+        analytics.load("1GnViBbx6zCC8OiEHFMAxXRDr9e4FQRD");
+        analytics.setAnonymousId(anonymousId);
+
+        if (!window.segmentGtmPageSent) {
+          window.segmentGtmPageSent = true;
+          analytics.page();
+        }
+      };
+
+      if (!window.segmentBootBound) {
+        window.segmentBootBound = true;
+        window.addEventListener("CookiebotOnAccept", function() {
+          if (window.segmentBoot) window.segmentBoot();
+        });
+      }
+
+      if (!analytics.initialize && !analytics.invoked) {
+        analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware"];analytics.factory=function(t){return function(){var e=Array.prototype.slice.call(arguments);e.unshift(t);analytics.push(e);return analytics}};for(var t=0;t<analytics.methods.length;t++){var e=analytics.methods[t];analytics[e]=analytics.factory(e)}
+        analytics.load=function(t,e){var n=document.createElement("script");n.type="text/javascript";n.async=!0;n.src="https://cdn.segment.com/analytics.js/v1/"+t+"/analytics.min.js";var a=document.getElementsByTagName("script")[0];a.parentNode.insertBefore(n,a);analytics._loadOptions=e};analytics.SNIPPET_VERSION="4.1.0";
+        analytics.addSourceMiddleware(({ payload, next }) => {
+          if (payload.type() === "page" || !window.segmentStatisticsConsented()) {
+            payload.obj.integrations = payload.obj.integrations || {};
+            payload.obj.integrations["Segment.io"] = false;
+          }
+          next(payload);
+        });
+      }
+
+      window.segmentBoot();
+    }();
+  </script>
+
+
+<script id="stripe-js" src="/js.stripe.com/clover/pIFOsZdPERsD.js"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/JnTY7ByoMRWW.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/j53PoIA7QXab.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/UTZjQDNHFVo2.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/vEHjfZ8mgH3p.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/1c6d3mzKNxXR.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/6fHvgh8Ba6FK.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/J1XoZCNRp6eY.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/NTixDAnM1adb.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/Lnt2xDh7kK4J.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/v9lhp4X6izV0.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/vMeDVROxp3oL.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/tD6YuOSw0j3P.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/NlewA2dA3vTA.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/6L8tcI4Tc0XN.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/precuwdf8jCS.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/gRXTf3F8p8d2.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/Ty7yNSFCcFBW.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/DI9MmrgA4MeK.js" data-turbo-track="reload"></script>
+<script src="/application.cdn.bbcmaestro.com/packs/js/9zAZdxGs9OBa.js" data-turbo-track="reload"></script>
+<script>
+  window.analyticsProperties = {"applied_promotions":{"coupon_code":null,"voucher_code":null},"country":"NL","currency":"EUR","features":{"checkout_discount_code_input":true,"checkout_upgrade":false,"free_trial":false,"freemium_fakedoor_v2":false,"subscription_cancel_button_in_last_30_days":false,"subscription_cancel_ui":true,"subscription_to_membership":false,"svod_purchase_ppv_gift":false,"svod_purchase_ppv_gift_copy":false},"logged_in":false,"maybe_bot":false,"most_recent_course_presales_page_visit_id":null,"most_recent_course_presales_page_visit_title":null,"access_type":"none"};
+</script>
+<script>
+  document.addEventListener('turbo:load', function(event) {
+    var url = (event.detail && event.detail.url) || (event.data && event.data.url) || window.location.href;
+    window.dataLayer = window.dataLayer || [];
+  
+    dataLayer.push({
+      'event':'pageView',
+      'pageType': 'homepage',
+      'virtualUrl': url
+    });
+  });
+</script>
+
+<link rel="icon" href="/gcn/logo.jpeg" type="image/jpeg">
+<link href="/site.webmanifest" rel="manifest">
+<meta content="#f5c538" name="msapplication-TileColor">
+<meta content="#FFFFFF" name="theme-color">
+
+<meta name="csrf-param" content="authenticity_token">
+<meta name="csrf-token" content="UsNCljKtUw1z_MupE0JHjfmJOtBtZ7F_KlleyY60myHa2i07ZzbYdzp5QFw9Rod7NC3j3BWtWXovSMfO8b5iHg">
+
+
+<link rel="stylesheet" href="/gcn/ten-questions.css">
+<link rel="stylesheet" href="/gcn/masterclass-dialog.css">
+<script src="/gcn/masterclass-dialog.js" defer></script>
+<script src="/gcn/newsletter-banner.js" defer></script>
+<link rel="stylesheet" href="/gcn/advisory.css">
+<script src="/gcn/advisory-enquiry.js" defer></script>
+</head>
+<body class="" data-controller="cookiebot smartbanner">
+
+
+<div></div>
+  <a class="btn btn-primary bm-skip-link " data-turbo="false" href="#main-content">
+      Skip to main content
+
+</a>
+
+<header class="bm-header js-navbar-reload bm-header--neutral-900">
+<div class="bm-container-lg bm-header__container">
+<a class="bm-header__logo u-focus-outline" data-turbo="false" href="/"><img src="/gcn/logo.jpeg" alt="GCN" width="44" height="44" style="display:block;width:44px;height:44px;max-height:none;object-fit:cover">
+</a><div class="ml-auto">
+  <button class="bm-nav-toggle js-nav-toggle p-0" aria-controls="navbar-content" aria-expanded="false" aria-label="Toggle navigation" data-target="#navbar-content" type="button">
+    <span class="bm-menu-text bm-menu-text__menu bm-sub-heading--sm mr-3">Menu</span>
+    <span class="bm-menu-text bm-menu-text__close bm-sub-heading--sm mr-3">Close</span>
+    <div class="bm-nav-toggle__icon bm-nav-toggle__icon--dark"></div>
+  </button>
+</div>
+
+<nav aria-label="Primary" class="navbar navbar-expand-lg bm-navbar p-0" role="navigation">
+<div class="bm-navbar-content" id="navbar-content">
+<ul class="navbar-nav bm-nav-list">
+<li class="nav-item bm-nav-item">
+<a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline" href="/#section-pricing-options">Membership</a>
+</li>
+<li class="nav-item bm-nav-item">
+<a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline " href="/#section-pricing-options">Pricing Options</a>
+</li>
+<li class="nav-item bm-nav-item">
+<a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline " href="/courses">All Courses</a>
+</li>
+<li class="nav-item bm-nav-item"><a class="cta-link bm-sub-heading--sm has-underline--slide u-focus-outline" href="/advisory">Advisory</a></li>
+<li class="mt-4 text-center mt-lg-0">
+<p class="font-sm text-neutral-50 d-lg-none">Already have an account?
+</p>
+  <a class="btn btn-primary btn--tight " href="/users/identity">
+      Log In
+
+</a>
+</li>
+</ul>
+</div>
+</nav>
+</div>
+
+</header>
+<main class="bm-application-layout" id="main-content">
+
+<div class="full-width">
+<div class="vc-hero">
+<div class="bm-bg-video js-video-cache-container bm-hero-new__background">
+<div class="bm-hero__bg-video vjs-bm" style="background: transparent url(/gcn/hero-poster.webp) center top / cover no-repeat ;container-type: size;">
+<iframe loading="eager" src="https://www.youtube-nocookie.com/embed/NuocnNNkuCQ?autoplay=1&amp;mute=1&amp;loop=1&amp;playlist=NuocnNNkuCQ&amp;controls=1&amp;rel=0&amp;playsinline=1&amp;iv_load_policy=3" title="GCN homepage video" allow="autoplay; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:50%;transform:translateX(-50%);width:max(100cqw, 177.778cqh);height:max(100cqh, 56.25cqw);border:0;pointer-events:auto"></iframe>
+</div>
+<div class="bm-hero-new__background--overlay"></div>
+</div>
+
+<div class="vc-hero__overlay" style="pointer-events:none">
+<div class="bm-container-md">
+<div class="vc-hero__overlay__container">
+<div>
+<h2 class="mb-0">Let the greatest be your teacher</h2>
+<h1 class="bm-sub-heading font-weight-light text-neutral-50 mt-2 mb-0">World-class online courses</h1>
+<div class="mt-4 d-md-none">
+<div class="d-flex flex-column mr-0 mr-md-3 align-items-start flex-sm-row">
+
+  <a style="pointer-events:auto" class="btn btn-primary btn-cta " data-controller="analytics-link-tracking" data-analytics-link-tracking-id-value="ExploreSubscriptionCTAClick" href="/#section-pricing-options">
+      Join GCN
+
+</a>
+
+  <a style="pointer-events:auto" class="btn btn-ghost-white btn-cta mt-3 mt-sm-0 ml-sm-3 " data-controller="analytics-link-tracking" data-analytics-link-tracking-id-value="DiscoverCoursesCTAClick" href="/courses">
+      Discover Courses
+
+</a>
+</div>
+</div>
+<div class="d-none d-md-block mt-4">
+<div class="d-flex mb-2 mb-md-0">
+
+  <a style="pointer-events:auto" class="btn btn-primary btn-cta has-underline--tab-slide bm-nav-item--cta " data-controller="analytics-link-tracking" data-analytics-link-tracking-id-value="ExploreSubscriptionCTAClick" href="/#section-pricing-options">
+      Join GCN
+
+</a>
+
+  <a style="pointer-events:auto" class="btn btn-ghost-white btn-cta ml-md-3 " data-controller="analytics-link-tracking" data-analytics-link-tracking-id-value="DiscoverCoursesCTAClick" href="/courses">
+      Discover Courses
+
+</a>
+</div>
+</div>
+<span class="d-block mt-2 mt-md-3 text-neutral-50 vc-hero__overlay__subscription-text font-sm">
+Access all courses for just <span class="">₦30,000</span> a month
+</span>
+<div class="text-white">
+
+</div>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div id="ten-questions" class="u-section-padding-top bg-neutral-900">
+  <div class="text-neutral-50 full-width">
+<div class="container bm-container-md"><div class="align-items-xs-center d-flex flex-column flex-xs-row justify-content-between vc-carousel__header">
+      <h2 class="h2 text-neutral-50 mb-0 mr-4 mr-sm-0 vc-h2">
+        10 Questions
+</h2>
+<a class="cta-link has-underline text-nowrap font-weight-bold align-self-start align-self-xs-center has-underline--permanent mt-2 mb-4 mt-xs-0 mb-xs-0 text-neutral-50 u-focus-outline" href="/episodes">      All <span class="sr-only">GCN episodes</span>
+</a>
+</div>
+</div><div class="vc-carousel-wrapper">
+<div class="vc-carousel vc-carousel--pages-4 vc-carousel--default u-section-margin-top" data-controller="carousel"><ul class="vc-carousel__list position-relative mb-0" data-carousel-target="list">
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="gcn-question-card" draggable="false" href="/episodes/why-your-business-isnt-becoming-a-brand">
+<div class="gcn-question-card__thumbnail">
+<img alt="" src="/gcn/media/10-questions/X9zwdUxJmUA-HD.jpg">
+<span class="gcn-question-card__duration">37:03 MINS</span>
+</div>
+<p class="gcn-question-card__label">10 Questions</p>
+<h3 class="gcn-question-card__title">Why Your Business Isn’t Becoming a Brand</h3>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="gcn-question-card" draggable="false" href="/episodes/why-your-business-gets-attention-but-no-revenue">
+<div class="gcn-question-card__thumbnail">
+<img alt="" src="/gcn/media/10-questions/ExO1AxJk0VE-HD.jpg">
+<span class="gcn-question-card__duration">31:32 MINS</span>
+</div>
+<p class="gcn-question-card__label">10 Questions</p>
+<h3 class="gcn-question-card__title">Why Your Business Gets Attention But No Revenue</h3>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="gcn-question-card" draggable="false" href="/episodes/why-investors-ignore-most-startups-and-what-they-want-instead">
+<div class="gcn-question-card__thumbnail">
+<img alt="" src="/gcn/media/10-questions/aBIoaKMczxA-HD.jpg">
+<span class="gcn-question-card__duration">31:39 MINS</span>
+</div>
+<p class="gcn-question-card__label">10 Questions</p>
+<h3 class="gcn-question-card__title">Why Investors Ignore Most Startups (And What They Want Instead)</h3>
+</a>
+</li>
+</ul>
+<div class="vc-carousel__controls">
+<button class="btn btn-chevron vc-carousel__controls--previous" data-action="click->carousel#previous" data-carousel-target="previousButton">
+<svg fill="none" height="18" viewBox="0 0 9 18" width="9" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="m7.87988 16.6801-5.76-7.68005 5.76-7.68" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Previous</span>
+</button>
+<button class="btn btn-chevron vc-carousel__controls--next" data-action="click->carousel#next" data-carousel-target="nextButton">
+<svg width="9" height="18" viewBox="0 0 9 18" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="M1.12012 1.31995L6.88012 8.99995L1.12012 16.6799" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Next</span>
+</button>
+</div>
+</div></div>
+</div>
+</div>
+
+
+
+  <div class="bg-neutral-900 u-section-padding-top ">
+    <div class="bm-homepage__content-start">
+      <!-- gcn:course-catalog:start -->
+<div class="text-neutral-50 full-width">
+<div class="container bm-container-md"><div class="align-items-xs-center d-flex flex-column flex-xs-row justify-content-between vc-carousel__header">
+<h2 class="mb-0 vc-h2 position-relative text-white">GCN Masterclass</h2>
+
+
+</div>
+</div><div class="vc-carousel-wrapper">
+<div class="vc-carousel vc-carousel--pages-3 vc-carousel--posters u-section-margin-top" data-controller="carousel"><ul class="vc-carousel__list position-relative mb-0" data-carousel-target="list">
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" id="content-marketing" href="/courses#content-marketing" data-preview="https://greatconversationnetwork.com/wp-content/themes/gcn-network-theme/assets/videos/Content-Marketing-Promo-Video.mp4" data-masterclass-card aria-haspopup="dialog" data-turbo="false" data-description="Build content strategies that attract attention, earn trust and drive business growth." data-original-price="₦120,000" data-price="₦60,000" data-sale="50% off" data-enroll="https://paystack.shop/pay/6v9owzz29t">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/masterclass/content-marketing-gift-arku.jpeg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Gift Arku</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">Content Marketing Class</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" id="fundraising" href="/courses#fundraising" data-preview="https://greatconversationnetwork.com/wp-content/themes/gcn-network-theme/assets/videos/Fundraising-Promo-Video.mp4" data-masterclass-card aria-haspopup="dialog" data-turbo="false" data-description="Prepare your business, structure deals, engage investors and raise capital." data-original-price="₦120,000" data-price="₦60,000" data-sale="50% off" data-enroll="https://paystack.shop/pay/8f0q4jwaq8">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/masterclass/fundraising-course.jpeg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Osita Uche James</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">Fundraising Class</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" id="brand-strategy" href="/courses#brand-strategy" data-preview="https://greatconversationnetwork.com/wp-content/themes/gcn-network-theme/assets/videos/Brand-Strategy-Promo-Video.mp4" data-masterclass-card aria-haspopup="dialog" data-turbo="false" data-description="Turn consumer insight into powerful campaign ideas and communication that drives impact." data-original-price="₦120,000" data-price="₦60,000" data-sale="50% off" data-enroll="https://paystack.shop/pay/-btjud6sa1">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/masterclass/2353t4-973x1024.webp"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Mr. Cyril Nwaoha</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">Brand Strategy Class</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" id="brand-story" href="/courses#brand-story" data-preview="https://greatconversationnetwork.com/wp-content/themes/gcn-network-theme/assets/videos/Brand-Story-Promo-Video.mp4" data-masterclass-card aria-haspopup="dialog" data-turbo="false" data-description="Create authentic stories that sharpen positioning and build lasting brand value." data-original-price="₦120,000" data-price="₦60,000" data-sale="50% off" data-enroll="https://paystack.shop/pay/275m3jn91a">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/masterclass/image-973x1024.jpeg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Chiamaka Udechukwu</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">Brand Story Class</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" id="business-systems" href="/courses#business-systems" data-preview="https://greatconversationnetwork.com/wp-content/uploads/2026/09/Business-System-Promo-Video.mp4" data-masterclass-card aria-haspopup="dialog" data-turbo="false" data-description="Build repeatable systems that improve efficiency, accountability and scalability." data-original-price="₦120,000" data-price="₦60,000" data-sale="50% off" data-enroll="https://paystack.shop/pay/iihcoko811">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/masterclass/business-800.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Ayo Adisa</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">Business Systems Class</p>
+</div>
+</a>
+</li>
+</ul>
+<div class="vc-carousel__controls">
+<button class="btn btn-chevron vc-carousel__controls--previous" data-action="click->carousel#previous" data-carousel-target="previousButton">
+<svg fill="none" height="18" viewBox="0 0 9 18" width="9" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="m7.87988 16.6801-5.76-7.68005 5.76-7.68" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Previous</span>
+</button>
+<button class="btn btn-chevron vc-carousel__controls--next" data-action="click->carousel#next" data-carousel-target="nextButton">
+<svg width="9" height="18" viewBox="0 0 9 18" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="M1.12012 1.31995L6.88012 8.99995L1.12012 16.6799" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Next</span>
+</button>
+</div>
+</div></div>
+</div>
+
+
+<!-- gcn:course-catalog:end -->
+          <div class="u-section-padding-top-lg bg-neutral-900">
+            <link rel="stylesheet" href="/assets.reviews.io/css/widgets/carousel-widget__t%3D2023092909.css">
+<link rel="stylesheet" href="/assets.reviews.io/iconfont/reviewsio-icons/style__t%3D2023092909.css">
+
+<div class="container bm-container-md">
+    <div id="reviewsio-carousel-widget" data-controller="analytics--interactions" data-analytics--interactions-config-value="{&quot;prefix&quot;:&quot;ReviewsIO&quot;,&quot;interactions&quot;:[{&quot;selector&quot;:&quot;.R-ReviewsioLogo__image&quot;,&quot;type&quot;:&quot;click&quot;,&quot;name&quot;:&quot;Link Click&quot;,&quot;extractor&quot;:&quot;link&quot;},{&quot;selector&quot;:&quot;.CarouselWidget__list&quot;,&quot;type&quot;:[&quot;wheel&quot;,&quot;swipe&quot;,&quot;click&quot;],&quot;name&quot;:&quot;Interaction&quot;}],&quot;debounce&quot;:true,&quot;once&quot;:true}">
+  </div>
+</div>
+<script>
+  function loadReviewsIoWidgetScript() {
+    script = document.createElement("script");
+    script.type = "text/javascript";
+    script.async = true;
+    script.src = "https://widget.reviews.io/carousel-inline-iframeless/dist.js?_t=2023092909";
+    script.onload = renderReviewsIoWidget;
+    document.getElementsByTagName("head")[0].appendChild(script);
+  }
+
+  function renderReviewsIoWidget() {
+    new carouselInlineWidget(
+      'reviewsio-carousel-widget',
+      {
+        /*account ID:*/
+        store: 'www.bbcmaestro.com',
+        sku: "",
+        lang: 'en',
+        carousel_type: 'default',
+        styles_carousel: 'CarouselWidget--sideHeader--withcards',
+        /*Widget settings:*/
+        options:{
+          general:{
+            /*What reviews should the widget display? Available options: company, product, third_party. You can choose one type or multiple separated by comma.*/
+            review_type: "company, product",
+            /*Minimum number of reviews required for widget to be displayed*/
+            min_reviews: '1',
+            /*Maximum number of reviews to include in the carousel widget.*/
+            max_reviews: '20',
+            address_format: 'COUNTRY',
+            /*Carousel auto-scrolling speed. 3000 = 3 seconds. If you want to disable auto-scroll, set this value to false.*/
+            enable_auto_scroll: 10000,
+          },
+          header:{
+            /*Show overall rating stars*/
+            enable_overall_stars: true,
+            rating_decimal_places: 1,
+          },
+          reviews: {
+            /*Show customer name*/
+            enable_customer_name: true,
+            /*Show customer location*/
+            enable_customer_location: true,
+            /*Show "verified review" badge*/
+            enable_verified_badge: true,
+            /*Show "verified subscriber" badge*/
+            enable_subscriber_badge: true,
+            /*Show "I recommend this product" badge (Only for product reviews)*/
+            enable_recommends_badge: true,
+            /*Show photos attached to reviews*/
+            enable_photos: true,
+            /*Show videos attached to reviews*/
+            enable_videos: true,
+            /*Show when review was written*/
+            enable_review_date: true,
+            /*Hide reviews written by the same customer (This may occur when customer reviews multiple products)*/
+            disable_same_customer: true,
+            /*Minimum star rating*/
+            min_review_percent: "4",
+            /*Show 3rd party review source*/
+            third_party_source: true,
+            /*Hide reviews without comments (still shows if review has a photo)*/
+            hide_empty_reviews: true,
+            /*Show product name*/
+            enable_product_name: true,
+            /*Show only reviews which have specific tags (multiple semicolon separated tags allowed i.e tag1;tag2)*/
+            tags: "",
+            /*Show branch, only one input*/
+            branch: "",
+            enable_branch_name: false,
+          },
+          popups: {
+            /*Make review items clickable (When they are clicked, a popup appears with more information about a customer and review)*/
+            enable_review_popups:  true,
+            /*Show "was this review helpful" buttons*/
+            enable_helpful_buttons: true,
+            /*Show how many times review was upvoted as helpful*/
+            enable_helpful_count: true,
+            /*Show share buttons*/
+            enable_share_buttons: true,
+          },
+        },
+        translations: {
+          verified_customer:  "Verified Customer",
+        },
+        styles:{
+          /*Base font size is a reference size for all text elements. When base value gets changed, all TextHeading and TexBody elements get proportionally adjusted.*/
+          '--base-font-size': '16px',
+          '--base-maxwidth':'100%',
+          /*Logo styles:*/
+          '--reviewsio-logo-style':'var(--logo-inverted)',
+          /*Star styles:*/
+          '--common-star-color':'#f5c538',
+          '--common-star-disabled-color':' rgba(0,0,0,0.25)',
+          '--medium-star-size':'40px',
+          '--small-star-size':'28px', /*Modal*/
+          '--x-small-star-size':'28px',
+          '--x-small-star-display':'inline-flex',
+          /*Header styles:*/
+          '--header-order':'1',
+          '--header-width':'280px',
+          '--header-bg-start-color':'#333333',
+          '--header-bg-end-color':'#333333',
+          '--header-gradient-direction':'135deg',
+          '--header-padding':'3rem',
+          '--header-border-width':'0px',
+          '--header-border-color':'rgba(0,0,0,0.1)',
+          '--header-border-radius':'0px',
+          '--header-shadow-size':'0',
+          '--header-shadow-color':'rgba(0, 0, 0, 0.05)',
+          /*Header content styles:*/
+          '--header-star-color':'#f5c538',
+          '--header-disabled-star-color':'#666666',
+          '--header-heading-text-color':'#FFFFFF',
+          '--header-heading-font-size':'18',
+          '--header-heading-font-weight':'inherit',
+          '--header-heading-line-height':'inherit',
+          '--header-heading-text-transform':'inherit',
+          '--header-subheading-text-color':'#F2F2F2',
+          '--header-subheading-font-size':'16',
+          '--header-subheading-font-weight':'300',
+          '--header-subheading-line-height':'inherit',
+          '--header-subheading-text-transform':'inherit',
+          /*Review item styles:*/
+          '--item-maximum-columns':'5',/*Must be 3 or larger*/
+          '--item-background-start-color':'#F2F2F2',
+          '--item-background-end-color':'#F2F2F2',
+          '--item-gradient-direction':'135deg',
+          '--item-padding':'1.5em',
+          '--item-border-width':'0px',
+          '--item-border-color':'rgba(0,0,0,0.1)',
+          '--item-border-radius':'0px',
+          '--item-shadow-size':'10px',
+          '--item-shadow-color':'rgba(0,0,0,0.05)',
+          /*Heading styles:*/
+          '--heading-text-color':' #0E1311',
+          '--heading-text-font-weight':' 600',
+          '--heading-text-font-family':'inherit',
+          '--heading-text-line-height':' 1.4',
+          '--heading-text-letter-spacing':'0',
+          '--heading-text-transform':'none',
+          /*Body text styles:*/
+          '--body-text-color':' #0E1311',
+          '--body-text-font-weight':'400',
+          '--body-text-font-family':' inherit',
+          '--body-text-line-height':' 1.4',
+          '--body-text-letter-spacing':'0',
+          '--body-text-transform':'none',
+          /*Scroll button styles:*/
+          '--scroll-button-icon-color': "#F2F2F2",
+          '--scroll-button-icon-size':'24px',
+          '--scroll-button-bg-color':'transparent',
+          '--scroll-button-border-width':'0px',
+          '--scroll-button-border-color':'rgba(0,0,0,0.1)',
+          '--scroll-button-border-radius':'60px',
+          '--scroll-button-shadow-size':'0px',
+          '--scroll-button-shadow-color':'rgba(0,0,0,0.1)',
+          '--scroll-button-horizontal-position':'3px',
+          '--scroll-button-vertical-position':'0px',
+          /*Badge styles:*/
+          '--badge-icon-color':'#29766F',
+          '--badge-icon-font-size':'15px',
+          '--badge-text-color':'#29766F',
+          '--badge-text-font-size':'inherit',
+          '--badge-text-letter-spacing':'inherit',
+          '--badge-text-transform':'inherit',
+          /*Author styles:*/
+          '--author-font-size':'inherit',
+          '--author-font-weight':'inherit',
+          '--author-text-transform':'inherit',
+          /*Product photo or review photo styles:*/
+          '--photo-video-thumbnail-size':'60px',
+          '--photo-video-thumbnail-border-radius':'0px',
+          /*Popup styles:*/
+          '--popup-backdrop-color':'rgba(0,0,0,0.75)',
+          '--popup-color':'#F2F2F2',
+          '--popup-star-color':'#f5c538',
+          '--popup-disabled-star-color':'inherit',
+          '--popup-heading-text-color':'inherit',
+          '--popup-body-text-color':'inherit',
+          '--popup-badge-icon-color':'inherit',
+          '--popup-badge-icon-font-size':'19px',
+          '--popup-badge-text-color':'inherit',
+          '--popup-badge-text-font-size':'14px',
+          '--popup-border-width':'0px',
+          '--popup-border-color':'rgba(0,0,0,0.1)',
+          '--popup-border-radius':'0px',
+          '--popup-shadow-size':'0px',
+          '--popup-shadow-color':'rgba(0,0,0,0.1)',
+          '--popup-icon-color':'#0E1311',
+          /*Tooltip styles:*/
+          '--tooltip-bg-color':'#0E1311',
+          '--tooltip-text-color':'#FFFFFF',
+        },
+      }
+    );
+  }
+
+  loadReviewsIoWidgetScript();
+</script>
+
+          </div>
+        
+      
+    </div>
+  </div>
+
+
+  <div class="bg-neutral-900 u-section-padding-top u-section-padding-top-lg">
+    <div class="">
+      <div class="text-neutral-50 full-width">
+<div class="container bm-container-md"><div class="align-items-xs-center d-flex flex-column flex-xs-row justify-content-between vc-carousel__header">
+<h2 class="mb-0 vc-h2 position-relative text-white">Talk Shows</h2>
+
+
+</div>
+</div><div class="vc-carousel-wrapper">
+<div class="vc-carousel vc-carousel--pages-3 vc-carousel--posters u-section-margin-top" data-controller="carousel"><ul class="vc-carousel__list position-relative mb-0" data-carousel-target="list">
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/the-real-reason-african-startups-struggle-to-scale">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/JTZ39RrG148-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">The REAL Reason African Startups Struggle to Scale</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">57:59 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/the-future-of-business-growth-in-africa-3-core-levers">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/LgXjvLKFwwM-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">THE FUTURE OF BUSINESS GROWTH IN AFRICA: 3 CORE LEVERS</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">1:04:56 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/how-to-build-wealth-retire-early-avoid-bad-investments">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/BQFP2xwqfSo-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">HOW TO BUILD WEALTH, RETIRE EARLY &amp; AVOID BAD INVESTMENTS</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">55:58 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/why-serious-founders-register-in-the-us-the-truth-about-funding">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/sHcEwtKPfyw-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Why Serious Founders Register in the US—The Truth About Funding</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">48:58 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/most-african-brands-are-forgettable-heres-how-winning-brands-build-trust">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/QvuYwwlDNb0-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Most African Brands Are Forgettable—Here’s How Winning Brands Build Trust</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">47:56 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/why-most-nigerian-businesses-fail-at-marketing-secrets-from-top-brand-managers">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/112.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Why Most Nigerian Businesses FAIL at Marketing | Secrets From Top Brand Managers</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">1:01:50 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/dont-apply-for-a-business-loan-in-nigeria-until-you-watch-this">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/TJCkKyYW-4A-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Don’t Apply for a Business Loan in Nigeria Until You Watch This</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">52:48 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/why-most-african-small-businesses-fail-and-how-to-avoid-it">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/a_1o2DL5HdU-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Why Most African Small Businesses Fail (And How to Avoid It)</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">47:29 MINS</p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/humans-vs-ai-with-nicolas-akpas-ep-2-great-conversation">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/talk-shows/INFXstevwps-HD.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Humans vs AI with Nicolas Akpas | Ep. 2 Great Conversation</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0">1:00:20 MINS</p>
+</div>
+</a>
+</li>
+</ul>
+<div class="vc-carousel__controls">
+<button class="btn btn-chevron vc-carousel__controls--previous" data-action="click->carousel#previous" data-carousel-target="previousButton">
+<svg fill="none" height="18" viewBox="0 0 9 18" width="9" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="m7.87988 16.6801-5.76-7.68005 5.76-7.68" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Previous</span>
+</button>
+<button class="btn btn-chevron vc-carousel__controls--next" data-action="click->carousel#next" data-carousel-target="nextButton">
+<svg width="9" height="18" viewBox="0 0 9 18" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="M1.12012 1.31995L6.88012 8.99995L1.12012 16.6799" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Next</span>
+</button>
+</div>
+</div></div>
+</div>
+
+
+    </div>
+  </div>
+
+    <section class="bg-neutral-900 u-section-padding-top" id="trailer">
+<div class="bm-container-md">
+<h2 class="vc-h2 text-center text-tertiary mb-0">
+Time to start something new
+</h2>
+<div class="bm-showreel u-m-offset mx-sm-auto">
+<div class="bm-container-video bm-container-video--full-width js-video-cache-container bm-ratio bm-ratio--16-9 bm-shadow-card u-section-margin-top">
+<video-js class="vjs-bm js-video video-js video-player vjs-big-play-centered vjs-autoplay-showreel vjs-autoplay-showreel--hide-elements vjs-autoplay-showreel--volume-left-side" controls="" muted="" loop="" playsinline="" preload="auto" data-aria-title="GCN Trailer" data-showreel-player="true" data-play-when-in-view="true"><source src="https://greatconversationnetwork.com/wp-content/themes/gcn-network-theme/assets/videos/Content-Marketing-Promo-Video.mp4" type="video/mp4"></video-js>
+</div>
+</div>
+</div>
+</section>
+
+
+
+<div class="u-section-padding-top-lg bg-neutral-900">
+<div class="bm-container-md bm-container--no-padding-right">
+<section class="d-flex flex-column flex-md-row | vc-plans__grid" id="section-pricing-options">
+  <div>
+    <h2 class="h2 mb-0 text-neutral-50 vc-h1">
+      Pricing options
+</h2>
+    <ul class="bm-list rythm-y-2 vc-plans__list bm-list--unstyled">
+    <li class="text-neutral-50 vc-plans__benefit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-primary" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+          Browse GCN’s five featured masterclasses
+</li>
+    <li class="text-neutral-50 vc-plans__benefit">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-primary" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+          Choose a single masterclass or monthly membership
+</li>
+</ul>
+    <div class="d-none d-md-flex flex-column">
+      <a class="align-self-start d-inline-block cta-link has-underline font-weight-bold text-neutral-50" href="/contact">Confirm membership pricing with GCN</a>
+      <a class="align-self-start  d-inline-block mt-3 cta-link has-underline font-weight-bold text-neutral-50" href="/courses">See the five-course collection</a>
+    </div>
+
+  </div>
+
+  <div class="flex-md-fill | bm-pricing-table">
+      
+<div class="overflow-auto pt-3 pb-3">
+  <table class="vc-table w-100">
+      <caption class="sr-only">
+        Pricing plans
+      </caption>
+      <colgroup>
+          <col class="">
+          <col class="">
+          <col class="bg-neutral-800">
+      </colgroup>
+    <thead>
+      <tr>    <td class="vc-table__cell align-center"></td>
+
+    <th class="align-center vc-table__th text-center">
+      <h2 class="h4 text-white vc-h4 u-font-numeric u-bordered-heading">
+        One masterclass
+</h2></th>
+    <th class="position-relative align-center vc-table__th text-center">
+        <p class="bm-font-weight-bold text-uppercase bg-primary-500 text-neutral-900 vc-badge--centered font-xxs vc-badge vc-badge--small vc-table__badge">
+        Best value
+</p>
+      <h2 class="h4 text-white vc-h4 u-bordered-heading u-bordered-heading--primary">
+        Membership
+</h2></th>
+</tr>
+    </thead>
+    <tbody>
+        <tr>      <th class="align-center vc-table__th" scope="row">
+        <p class="font-sm text-neutral-200">
+          Price
+</p></th>
+      <td class="vc-table__cell align-top text-center">
+        <p class="font-lrg bm-font-weight-medium mb-0 font-x-lrg text-white">
+          ₦60,000
+</p>        <p class="font-xs mt-0 text-neutral-200">
+          launch price · one-time
+</p></td>
+      <td class="vc-table__cell align-top text-center">
+        <p class="font-lrg bm-font-weight-medium mb-0 font-x-lrg text-white">
+          ₦30,000
+</p>        <p class="font-xs mt-0 text-neutral-200">
+          / month
+</p></td>
+</tr>
+        <tr>    <th class="align-center vc-table__th" scope="row">
+      <p class="font-sm text-neutral-200">
+        Access
+</p></th>
+    <td class="vc-table__cell align-top text-center">
+      <p class="font-lrg bm-font-weight-medium mb-0 font-sm text-white">
+        One masterclass
+</p></td>
+    <td class="vc-table__cell align-top text-center">
+      <p class="font-lrg bm-font-weight-medium mb-0 font-sm text-white">
+        All courses
+</p>      <p class="font-xs mt-0 text-neutral-200">
+        With monthly membership
+</p></td>
+</tr>
+        
+        
+        
+        
+        <tr>    <td class="vc-table__cell--small align-center"></td>
+
+    <td class="vc-table__cell--small align-center text-center">
+          
+  <a class="btn btn-ghost-white align-self-lg-start btn--small " data-remote="false" data-controller="" data-action="" aria-label="Courses" href="/courses">
+      
+              Browse Masterclasses
+
+</a>
+
+</td>
+    <td class="vc-table__cell--small align-center text-center">
+        
+  <a class="btn btn-primary align-self-lg-start btn--tiny " href="/contact">
+      
+          Ask About Membership
+
+</a>
+</td>
+</tr>
+    </tbody>
+  </table>
+<p class="font-sm text-neutral-200 mb-0">
+  Five-course collection with lifetime access: <del>₦600,000</del> <strong class="text-white">₦300,000</strong> launch price.
+  <a class="cta-link has-underline text-neutral-50" href="/courses">View collection</a>
+</p>
+</div>
+
+<div class="d-flex d-md-none flex-column mt-3">
+  <a class="cta-link has-underline text-nowrap font-weight-bold align-self-start text-neutral-50" href="/contact">
+    Confirm membership pricing with GCN
+</a>  <a class="cta-link has-underline text-nowrap font-weight-bold align-self-start text-neutral-50 mt-3" href="/courses">
+    See the five-course collection
+</a></div>
+
+  </div>
+</section>
+
+</div>
+</div>
+<section class="bg-neutral-900 u-section-padding-top u-scroll-margin-top" id="upcoming">
+<div class="container bm-container-md"><div class="text-md-center">
+<h2 class="h2 text-neutral-50 vc-h2">Pick a Sideshow
+</h2><p class="text-neutral-200 vc-subtitle">
+ 
+</p>
+</div>
+<div class="text-neutral-50 full-width">
+<div class="container bm-container-md"><div class="align-items-xs-center d-flex flex-column flex-xs-row justify-content-between vc-carousel__header">
+
+
+</div>
+</div><div class="vc-carousel-wrapper">
+<div class="vc-carousel vc-carousel--pages-3 vc-carousel--posters u-section-margin-top" data-controller="carousel"><ul class="vc-carousel__list position-relative mb-0" data-carousel-target="list">
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/would-you-risk-your-job-to-build-a-business">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/pick-a-sideshow/eCiarv2FKuk.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Would You Risk Your Job to Build a Business?</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0"></p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/would-you-trust-ai-or-a-human">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/pick-a-sideshow/w5zpa8JlE9U.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Would You Trust AI or a Human?</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0"></p>
+</div>
+</a>
+</li>
+<li class="position-relative vc-carousel__list__item" data-action="click->carousel#preventNavigateOnDrag dragstart->carousel#preventDragOnLinks" data-carousel-target="item">
+<a class="vc-poster position-relative" href="/episodes/build-in-nigeria-or-start-over-abroad">
+<div class="vc-poster__background"><picture><img alt="" src="/gcn/media/pick-a-sideshow/Ek8IhkW3toc.jpg"></picture></div>
+<div class="vc-poster__copy">
+<h2 class="vc-poster__title mb-0 text-tertiary">Build in Nigeria or Start Over Abroad?</h2>
+<p class="vc-poster__subtitle text-neutral-250 font-xs mt-2 mt-md-3 mb-0"></p>
+</div>
+</a>
+</li>
+</ul>
+<div class="vc-carousel__controls">
+<button class="btn btn-chevron vc-carousel__controls--previous" data-action="click->carousel#previous" data-carousel-target="previousButton">
+<svg fill="none" height="18" viewBox="0 0 9 18" width="9" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="m7.87988 16.6801-5.76-7.68005 5.76-7.68" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Previous</span>
+</button>
+<button class="btn btn-chevron vc-carousel__controls--next" data-action="click->carousel#next" data-carousel-target="nextButton">
+<svg width="9" height="18" viewBox="0 0 9 18" fill="none" xmlns="http://www.w3.org/2000/svg" class="text-white" focusable="false">
+  <path d="M1.12012 1.31995L6.88012 8.99995L1.12012 16.6799" stroke="currentColor" stroke-width="2"></path>
+</svg>
+<span class="sr-only">Next</span>
+</button>
+</div>
+</div></div>
+</div>
+</div></section>
+
+  <section id="newsletter" class="bg-neutral-900 u-section-padding-top-lg">
+    <div class="container bm-container-md">
+      <section data-controller="mailing-list-signup" class="bm-marketing--coming-soon ">
+  <div class="bm-marketing__bg-image mx-auto px-md-3 py-md-7 text-left text-md-center">
+    <div data-mailing-list-signup-target="successfulContainer" class="d-none" role="status">
+      <h3 class="bm-marketing__heading text-neutral-50 text-center vc-h3">
+        Thanks for signing up
+      </h3>
+
+      <div class="bm-marketing__subtitle d-flex align-items-center justify-content-center mt-3 mb-0 mx-auto text-center" data-controller="clipboard">
+        <div>
+          <p class="d-inline-block mb-0 text-neutral-200">
+            Your unique 10% off discount code is
+              <span class="d-inline-block position-relative">
+                <span class="text-primary-400 position-relative" data-clipboard-target="source">
+                  NEW768933
+                </span>
+                <span class="position-relative">
+                  <button class="btn-reset | d-inline-block" data-action="clipboard#copy" type="button">
+                    <span class="sr-only">Copy discount code to your clipboard</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="bm-icon-16 text-primary-400" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 9h-9a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h9a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Z"></path><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                  </button>
+                  <span role="alert" aria-atomic="true" data-clipboard-target="success" class="bm-tooltip | bm-font-weight-medium bg-primary-500 font-sm position-absolute p-1 rounded text-neutral-900">
+                    <span class="text-neutral-50">Copied</span>
+                  </span>
+                </span>
+              </span>
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div data-mailing-list-signup-target="errorContainer" class="d-none">
+      <h3 class="bm-marketing__heading text-neutral-50 text-center mb-0">
+        Oops! Something went wrong
+      </h3>
+
+      <p class="bm-marketing__subtitle mt-2 mt-lg-3 mx-auto text-neutral-50 text-center">
+        Please try again later
+      </p>
+    </div>
+
+    <div data-mailing-list-signup-target="formContainer">
+      <h3 class="bm-marketing__heading text-neutral-50 text-center vc-h3 mb-0">
+        Free learning inspiration every month, straight into your inbox.
+      </h3>
+
+        <p class="bm-marketing__subtitle mt-2 mt-lg-3 px-2 mb-0 mx-auto text-neutral-200 text-center">
+          Get <span class="text-primary-400">10% off</span> your first order, and be the first to know about new launches, competitions and events.
+        </p>
+
+      <form id="banner-mailing_list-homepage-secondary" class="bm-marketing__form form-newsletter mt-4 mx-auto" action="/mailing_list" accept-charset="UTF-8" data-remote="true" method="post"><input type="hidden" name="authenticity_token" value="xHWFtYimovTMobuI16t26zXVnk9IB_YBnEl-2gQeXBkaLFQvj9y_R44aR__OGFsQfLwRldKWANtNIA2aXqcLHQ" autocomplete="off">
+          <input value="/" autocomplete="off" type="hidden" name="via" id="via">
+          <input value="10-percent-discount" autocomplete="off" type="hidden" name="label" id="label">
+
+        <div class="row no-gutters">
+          <label class="form-control-label string required sr-only" for="marketing-banner-email-homepage-secondary">Email</label>
+          <div class="col-8 col-sm-9">
+            <input id="marketing-banner-email-homepage-secondary" class="form-control form-control--dark form-control--border" placeholder="Enter email address" data-mailing-list-signup-target="emailInput" type="email" name="email">
+
+            <div class="invalid-feedback invalid-feedback--dark-bg text-left mt-2"></div>
+          </div>
+
+          <div class="col-4 col-sm-3">
+            <input type="submit" name="commit" value="Sign Up" id="email-submit-homepage-secondary" class="btn btn-sign-up border-0 has-underline--tab-slide w-100" disabled="disabled" data-mailing-list-signup-target="submitButton" data-disable-with="Sign Up">
+          </div>
+
+          <div class="col-12 m-auto">
+            <p class="form-mailing-list__terms text-left">
+  By joining the mailing list I consent to my personal data being processed by Maestro Media in accordance with the <a target="_blank" rel="noopener noreferrer" class="link" href="/privacy">privacy policy</a>. Our content is only for those over the age of 18.
+</p>
+
+          </div>
+        </div>
+</form>    </div>
+  </div>
+</section>
+
+</div>  </section>
+
+<div class="u-section-padding-top bg-neutral-900">
+<div class="container bm-container-md"><div class="tw-flex tw-flex-col lg:tw-flex-row tw-bg-white tw-pt-4 lg:tw-pt-0 lg:tw-items-center tw-pb-6 lg:tw-pb-0 tw-bg-blue-white" data-nosnippet="">
+  <img height="264" role="presentation" class="tw-hidden lg:tw-block" src="/gcn/media/masterclass/business-800.jpg">
+
+  <div class="tw-flex tw-flex-col lg:tw-pl-12 lg:tw-py-3 tw-justify-center">
+    <div class="tw-flex tw-items-center tw-justify-center lg:tw-justify-start tw-space-x-2">
+      <img src="/gcn/logo.jpeg" alt="GCN" width="24" height="24" style="display:block;width:24px;height:24px;max-height:none;object-fit:cover">
+      <p class="tw-text-neutral-800">
+        for Business
+</p>    </div>
+
+    <img role="presentation" class="lg:tw-hidden tw-w-full tw-pt-4" src="/gcn/media/masterclass/business-800.jpg">
+
+    <div class="tw-px-4 lg:tw-px-0">
+      <h2 class="tw-mb-0 tw-mt-5 tw-text-neutral-900 tw-text-center lg:tw-text-left tw-text-lg md:tw-text-lg lg:tw-text-3xl lg:tw-leading-8 tw-font-roboto-medium tw-font-medium">
+        Inspire your team to grow with GCN
+</h2>
+      <div class="tw-flex tw-items-center xl:tw-hidden">
+        <ul class="bm-list tw-mt-4 bm-list--unstyled">
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Flexible packages for teams of 10 to 1,000
+</li>
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Contact GCN for team pricing
+</li>
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Over 1,000 hours of content covering wellbeing, leadership, creativity, personal growth and more
+</li>
+</ul>
+      </div>
+
+      <div class="tw-flex tw-flex-col lg:tw-flex-row tw-mt-6 tw-gap-4" data-controller="analytics--interactions" data-analytics--interactions-config-value="{&quot;prefix&quot;:&quot;Microlearning&quot;,&quot;interactions&quot;:[{&quot;selector&quot;:&quot;.js-pricing-calculator&quot;,&quot;type&quot;:&quot;click&quot;,&quot;name&quot;:&quot;Build Package Clicked&quot;,&quot;extractor&quot;:&quot;link&quot;}],&quot;debounce&quot;:true,&quot;once&quot;:false}">
+          
+  <a class="btn  tw-py-4 tw-px-6 md:tw-px-8 tw-font-roboto-medium tw-no-wrap tw-text-white tw-text-xs tw-uppercase tw-tracking-label tw-bg-navy hover:tw-bg-navy-80 focus:tw-outline-2 focus:tw-outline-navy focus:tw-outline-offset-2 focus-visible:tw-outline-2 focus-visible:tw-outline-navy active:tw-bg-navy-80 js-pricing-calculator" href="/contact">
+      
+            Buy for your team
+
+</a>
+
+        
+  <a class="btn  tw-py-4 tw-px-6 md:tw-px-8 tw-font-roboto-medium tw-no-wrap tw-border tw-border-solid tw-border-navy tw-text-navy tw-text-xs tw-uppercase tw-tracking-label tw-bg-white focus:tw-outline-2 focus:tw-outline-navy focus:tw-outline-offset-2 focus-visible:tw-outline-2 focus-visible:tw-outline-navy active:tw-bg-navy active:tw-border-white active:tw-text-white" href="/business">
+      
+          Learn more <span class="sr-only"> about GCN for Business</span>
+
+</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="tw-hidden xl:tw-flex tw-items-center tw-mx-20">
+    <ul class="bm-list tw-mt-4 bm-list--unstyled">
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Flexible packages for teams of 10 to 1,000
+</li>
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Contact GCN for team pricing
+</li>
+    <li class="tw-text-sm tw-text-neutral-800 tw-text-left">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="tw-text-navy" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+      Over 1,000 hours of content covering wellbeing, leadership, creativity, personal growth and more
+</li>
+</ul>
+  </div>
+</div>
+
+</div></div>
+<section class="bg-neutral-900 u-section-padding-top u-section-padding-bottom">
+<div class="container bm-container-md"><h2 class="h2 text-md-center text-neutral-50 mb-0 vc-h1">Common questions
+</h2></div><div class="container bm-container-sm u-section-margin-top"><div id="faqs-accordion" class="accordion" data-controller="analytics--interactions" data-analytics--interactions-config-value="{&quot;prefix&quot;:&quot;FAQ Accordion&quot;,&quot;interactions&quot;:[{&quot;selector&quot;:&quot;.vc-accordion__item button&quot;,&quot;type&quot;:&quot;click&quot;,&quot;name&quot;:&quot;Button Click&quot;,&quot;extractor&quot;:&quot;text&quot;}],&quot;debounce&quot;:true,&quot;once&quot;:false}">
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-0" data-target="#faq-questions-0">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">What is GCN?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-0" class="collapse" aria-labelledby="faq-questions-0" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">GCN is a membership-based streaming platform, created to educate and inspire people to explore their creativity. Through pre-recorded lessons and detailed course notes, anyone can learn a wide range of disciplines and follow in the footsteps of experts respected all over the world.</p>
+
+<p class="font-sm text-neutral-50">GCN offers individual masterclasses, a five-course collection, and monthly membership.</p>
+
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-1" data-target="#faq-questions-1">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">How does GCN work?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-1" class="collapse" aria-labelledby="faq-questions-1" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">Simply purchase an individual course or an All Courses pass and get access to easy-to-follow video lessons. Watch on your computer, tablet or mobile and learn on demand, wherever and whenever you like. </p>
+
+<p class="font-sm text-neutral-50">Our courses are beginner-friendly and you can watch as many times as you like, at your own pace. </p>
+
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-2" data-target="#faq-questions-2">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Where is GCN available?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-2" class="collapse" aria-labelledby="faq-questions-2" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">GCN is currently available in the following territories: United Kingdom, Isle of Mann, Ireland, Jersey, Guernsey, Australia, South Africa, Canada, India, Brazil, Italy, Netherlands, Denmark, Spain, Germany, Belgium, Sweden, Switzerland, Portugal, Singapore, New Zealand, Norway, Hong Kong, UAE and USA. We are planning on launching GCN in other territories in the future. Please subscribe to our mailing list and follow our social media channels for updates.</p>
+
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-3" data-target="#faq-questions-3">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Is there a membership?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-3" class="collapse" aria-labelledby="faq-questions-3" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">Yes. GCN’s homepage advertises an all-access membership at ₦30,000 per month. <a href="/contact">Contact GCN to confirm the current subscription rate</a>.</p>
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-4" data-target="#faq-questions-4">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Do courses have subtitles?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-4" class="collapse" aria-labelledby="faq-questions-4" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">Yes, all our courses have English subtitles that can be accessed by clicking the CC button on the video player. We also have downloadable PDF course notes to go with each course, which offer more detailed information and tips. </p>
+
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-5" data-target="#faq-questions-5">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Do courses have deadlines?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-5" class="collapse" aria-labelledby="faq-questions-5" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">The five-course collection includes lifetime access to its recordings. For individual courses and memberships, <a href="/courses">check the terms of your selected offer</a>.</p>
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-6" data-target="#faq-questions-6">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Can I see a full list of available courses?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-6" class="collapse" aria-labelledby="faq-questions-6" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">Yes, you can see a full list of our current courses <a target="_blank" href="/courses">here.</a></p>
+
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-7" data-target="#faq-questions-7">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Can I get a membership refund?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-7" class="collapse" aria-labelledby="faq-questions-7" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50"><a href="/contact">Contact GCN</a> to confirm the refund terms for your purchase.</p>
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-8" data-target="#faq-questions-8">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">What's the difference between buying a single course or a membership?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-8" class="collapse" aria-labelledby="faq-questions-8" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50">An individual masterclass is a one-time purchase. GCN advertises monthly membership for access to all courses, and its five-course collection includes lifetime access to those recordings.</p>
+      </div>
+  </div>
+</div>
+
+    <div class="vc-accordion__item position-relative mx-auto">
+  <button type="button" class="focus-visible text-left text-uppercase vc-accordion__button d-flex align-items-center justify-content-between text-neutral-100 collapsed w-100 js-faq-btn" aria-expanded="false" data-toggle="collapse" aria-controls="faq-questions-9" data-target="#faq-questions-9">
+    <p class="vc-accordion__text bm-font-weight-bold text-neutral-50 mb-0">Does the membership include upcoming courses?</p>
+    <span class="btn-accordion-icon"></span>
+  </button>
+  <div id="faq-questions-9" class="collapse" aria-labelledby="faq-questions-9" data-parent="#faqs-accordion">
+      <div class="vc-accordion__answer">
+        <p class="font-sm text-neutral-50"><a href="/contact">Ask GCN</a> which releases are included in the current membership.</p>
+      </div>
+  </div>
+</div>
+
+
+</div>
+</div></section>
+
+
+
+
+<section class="bg-neutral-900 u-section-padding-top u-section-padding-bottom" aria-labelledby="homepage-advisory-heading">
+  <div class="container bm-container-md">
+    <h2 id="homepage-advisory-heading" class="h2 vc-h2 text-neutral-50">GCN Advisory</h2>
+    <p class="text-neutral-50 font-lrg">Your business deserves more customers. We build the systems to get them.</p>
+    <p class="text-neutral-200">We help African businesses strengthen their brands, attract the right customers and turn marketing into measurable revenue through strategy, execution and AI.</p>
+    <a class="btn btn-primary" href="/advisory">Explore our services</a>
+  </div>
+</section>
+</main>
+<div id="gcn-newsletter-banner" role="region" aria-label="Newsletter sign up" class="bm-sticky-footer | bg-white fixed-bottom fade hide d-none d-md-block" data-controller="mailing-list-signup sticky-footer">
+  <button type="button" aria-label="Dismiss newsletter sign-up banner" data-dismiss-newsletter class="btn btn-sm bg-white text-neutral-900" style="position:absolute;top:4px;right:8px;z-index:1;width:32px;height:32px;padding:0;font-size:24px;line-height:1"><span aria-hidden="true">&times;</span></button>
+  <div class="container bm-container-md align-items-center py-3">
+    
+    <!-- Start Success message -->
+    <div data-mailing-list-signup-target="successfulContainer" class="d-none py-2" role="status">
+      <div class="d-flex flex-row u-hflow-3 align-items-center justify-content-center w-100">
+  
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="bm-icon-24 flex-shrink-0 text-success-500" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6 9 17l-5-5"></path></svg>
+        <p class="text-neutral-900">
+          Thanks for signing up. Check your inbox - your discount code is on the way!
+</p>
+</div>
+    </div>
+    <!-- End Success message -->
+
+    <!-- Start error message -->
+    <div data-mailing-list-signup-target="errorContainer" class="d-none py-2" role="alert">
+      <div class="d-flex flex-row u-hflow-3 align-items-center justify-content-center w-100">
+  
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" class="bm-icon-24 flex-shrink-0 text-danger-500" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 6 6 18M6 6l12 12"></path></svg>
+        <p class="text-neutral-900">
+          Oops! Something went wrong. Please try again later.
+</p>
+</div>
+    </div>
+    <!-- End error message -->
+
+    <div data-mailing-list-signup-target="formContainer">
+      <div class="d-flex flex-row u-hflow-6 align-items-center justify-content-center">
+  
+        <div>
+          <p class="text-neutral-900">
+            Sign up to get free learning inspiration every month and <span class="bm-font-weight-medium text-primary-500">10% off</span> your first order!
+</p>        </div>
+        <div>
+          <form action="/mailing_list" accept-charset="UTF-8" data-remote="true" method="post"><input type="hidden" name="authenticity_token" value="IMV9rbzV0yO75osbr3GVH8mim2HFuWo7RhYxab1D2uVXX8UFM0o41K3qhz9La33yZubYpZ8h-5VyShxHJUUTRQ" autocomplete="off">
+            <div class="bm-input-and-button bm-input-and-button--dark">
+              <input value="/" autocomplete="off" type="hidden" name="via" id="via">
+              <input value="10-percent-discount-newsletter-footer-signup" autocomplete="off" type="hidden" name="label" id="label">
+              <label class="sr-only required" for="newsletter-footer-signup">Email Address</label>
+              <input id="newsletter-footer-signup" class="form-control form-control--bordered" placeholder="Enter email address" required="required" type="email" name="email">
+              <button name="button" type="submit" class="btn btn-primary">
+                Sign Up
+</button>            </div>
+</form>        </div>
+
+</div>
+    </div>
+</div></div>
+
+<footer class="bm-footer">
+
+<div class="bm-container-md bm-footer__container mb-5 pb-3 mb-md-0 pb-md-0">
+  <div class="bm-footer__left mb-5">
+    <a class="js-back-to-top" href="#">
+      <img src="/gcn/logo.jpeg" alt="GCN, back to top" width="48" height="48" class="bm-footer__logo mb-3" style="display:block;width:48px;height:48px;max-height:none;object-fit:cover">
+</a>
+      <label class="bm-footer__paragraph text-light d-block pr-5 mb-4">
+          Sign up below for free learning inspiration every month, straight into your inbox, plus get 10% off your first order.
+      </label>
+
+      <form id="footer-mailing_list" class="form-dark form-mailing-list js-mailing-list" data-controller="mailing-list-form-tracking" data-mailing-list-form-tracking-id-value="footer" data-action="mailing-list-form-tracking#trackFormSubmitted" data-path="https://www.bbcmaestro.com/" data-via="footer /" action="/mailing_list" accept-charset="UTF-8" method="post"><input type="hidden" name="authenticity_token" value="NhENhqHkNVEgPCMhILcpsUJ58HyGEPcq5Lxa017FbyHoSNwcpp4o4mKH31Y5BARKCxB_phyBAfA11SmTBHw4JQ" autocomplete="off">
+
+        <div class="bm-input-and-button bm-input-and-button--dark" aria-label="Sign up to newsletter">
+          <label class="sr-only" for="subscription-footer-email">Email address for newsletter subscription</label>
+          <input type="email" name="email" id="subscription-footer-email" value="" class="form-control form-control--dark" placeholder="Enter email address">
+          <button name="button" type="submit" class="btn btn-grey-dark has-underline--tab-slide border-0">
+            <span>Sign Up</span>
+</button>        </div>
+        <div class="invalid-feedback mt-2"></div>
+
+        <p class="form-mailing-list__terms text-left">
+  By joining the mailing list I consent to my personal data being processed by Maestro Media in accordance with the <a target="_blank" rel="noopener noreferrer" class="link" href="/privacy">privacy policy</a>. Our content is only for those over the age of 18.
+</p>
+
+</form>  </div>
+
+  <div class="bm-footer__right mb-5">
+    <nav class="bm-footer__nav" aria-label="Footer">
+      <div class="bm-footer__nav-list">
+        <h2 class="bm-footer__nav-heading mb-2 mb-md-4">About</h2>
+        <ul>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/terms">Terms</a>
+          </li>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/privacy">Privacy</a>
+          </li>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/cookies">Cookies</a>
+          </li>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/business">Business</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bm-footer__nav-list">
+        <h2 class="bm-footer__nav-heading mb-2 mb-md-4">Support</h2>
+        <ul>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/#faqs-accordion">FAQs</a>
+          </li>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/contact">Contact</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bm-footer__nav-list">
+        <h2 class="bm-footer__nav-heading mb-2 mb-md-4">Explore</h2>
+        <ul>
+          <li class="bm-footer__nav-item">
+            <a class="bm-footer__nav-link" href="/sitemap">Sitemap</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="bm-footer__nav-list">
+        <h2 class="bm-footer__nav-heading mb-2 mb-md-4">Follow</h2>
+        <ul>
+        </ul>
+      </div>
+    </nav>
+  </div>
+
+  <div class="bm-footer__bottom">
+    <div class="bm-footer__bottom-copy d-block">
+      <p class="mb-0">
+        GCN is a commercial platform developed and operated by Maestro Media Ltd under licence from BBC Studios Distribution Ltd.
+        BBC is a trademark of the British Broadcasting Corporation and is used under license. © 1996
+      </p>
+      <div class="d-flex align-items-center mt-2">
+        <svg width="100%" height="100%" viewBox="0 0 152 30" version="1.1" xmlns="http://www.w3.org/2000/svg" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" title="Maestro logo" class="bm-icon-70 h-auto" focusable="false">
+    <g transform="matrix(1,0,0,1,0,4)">
+        <g>
+            <g>
+                <path d="M0.773,0.221L152,0.221L152,21.778L0.773,21.778L0.773,0.221Z" style="fill:none;"></path>
+                <path d="M39.141,11.316L40.533,14.593L34.341,14.593L38.949,3.794L37.43,0.25L28.197,21.778L31.275,21.778L33.129,17.433L41.739,17.433L43.584,21.778L46.662,21.778L40.654,7.77L39.141,11.316ZM119.757,13.792L120.768,13.386C121.336,13.164 121.779,12.932 122.098,12.69C122.434,12.449 122.791,12.067 123.166,11.545C123.609,10.898 123.936,10.274 124.149,9.675C124.37,9.047 124.481,8.361 124.481,7.617L124.481,7.008C124.481,6.023 124.327,5.177 124.019,4.472C123.73,3.795 123.219,3.085 122.487,2.341C121.774,1.665 120.965,1.147 120.06,0.79C119.106,0.413 118.095,0.224 117.026,0.224L110.322,0.224L110.327,7.211L113.212,7.211L113.212,3.066L116.737,3.066C117.439,3.066 118.095,3.167 118.702,3.37C119.347,3.582 119.867,3.882 120.263,4.269L120.263,4.283C120.696,4.747 120.999,5.182 121.173,5.587C121.355,6.061 121.447,6.583 121.447,7.153C121.447,7.781 121.355,8.318 121.173,8.762C120.989,9.255 120.682,9.719 120.248,10.153C119.823,10.579 119.414,10.883 119.02,11.067C118.576,11.26 118.06,11.357 117.474,11.357L110.329,11.357L110.336,21.778L113.226,21.778L113.226,14.227L116.405,14.227L121.303,21.778L124.886,21.778L120.349,14.719L119.757,13.792ZM149.067,10.987C149.067,9.913 148.865,8.906 148.46,7.965C148.064,7.053 147.482,6.203 146.712,5.414C145.94,4.663 145.074,4.083 144.111,3.674C143.158,3.284 142.141,3.09 141.062,3.09C139.973,3.09 138.948,3.284 137.985,3.674C137.011,4.093 136.155,4.672 135.413,5.414C134.623,6.192 134.035,7.044 133.651,7.965C133.265,8.897 133.073,9.904 133.073,10.987C133.073,12.09 133.265,13.097 133.651,14.009C134.026,14.931 134.613,15.782 135.413,16.561C136.155,17.321 137.011,17.896 137.985,18.286C138.948,18.676 139.973,18.871 141.062,18.871C142.141,18.871 143.158,18.676 144.111,18.286C145.065,17.896 145.926,17.321 146.698,16.561C147.486,15.782 148.074,14.931 148.46,14.009C148.865,13.088 149.067,12.08 149.067,10.987ZM152,11.016C152,12.498 151.73,13.876 151.191,15.15C150.661,16.414 149.856,17.573 148.778,18.628C147.717,19.674 146.538,20.462 145.238,20.994C143.938,21.517 142.545,21.778 141.062,21.778C139.56,21.778 138.163,21.517 136.873,20.994C135.581,20.472 134.406,19.683 133.348,18.628C132.258,17.564 131.459,16.399 130.949,15.135C130.419,13.9 130.154,12.527 130.154,11.016C130.154,9.514 130.419,8.141 130.949,6.896C131.459,5.651 132.258,4.482 133.348,3.389C134.425,2.325 135.601,1.531 136.873,1.008C138.124,0.486 139.521,0.224 141.062,0.224C142.584,0.224 143.975,0.486 145.238,1.008C146.499,1.531 147.68,2.329 148.778,3.403C149.856,4.467 150.661,5.627 151.191,6.882C151.73,8.165 152,9.543 152,11.016ZM89.128,3.08L94.864,3.08L94.864,21.778L97.739,21.778L97.739,3.08L103.475,3.08L103.475,0.224L89.128,0.224L89.128,3.08ZM82.828,12.698C82.513,12.296 82.139,11.922 81.705,11.575C81.27,11.228 80.818,10.931 80.346,10.682C79.875,10.434 79.376,10.217 78.85,10.035C78.693,9.98 78.462,9.905 78.159,9.811C77.856,9.717 77.594,9.635 77.371,9.566C77.148,9.497 76.886,9.402 76.582,9.283C76.277,9.163 76.016,9.044 75.796,8.927C75.575,8.81 75.348,8.662 75.114,8.483C74.879,8.305 74.688,8.116 74.54,7.919C74.393,7.721 74.273,7.486 74.178,7.216C74.082,6.945 74.035,6.654 74.035,6.344C74.035,5.915 74.12,5.504 74.292,5.112C74.464,4.719 74.704,4.373 75.009,4.072C75.31,3.774 75.662,3.542 76.06,3.374C76.459,3.205 76.878,3.121 77.317,3.121C78.199,3.121 78.966,3.439 79.618,4.072C79.979,4.436 80.238,4.836 80.392,5.273L83.262,4.676C82.929,3.504 82.295,2.521 81.359,1.725C80.803,1.251 80.177,0.883 79.48,0.622C78.786,0.361 78.054,0.231 77.287,0.231C76.442,0.231 75.64,0.388 74.882,0.701C74.124,1.016 73.458,1.455 72.885,2.02C72.314,2.577 71.869,3.227 71.551,3.969C71.233,4.712 71.075,5.498 71.075,6.329C71.075,6.944 71.179,7.535 71.387,8.101C71.595,8.667 71.889,9.176 72.271,9.627C72.83,10.291 73.48,10.827 74.22,11.235C74.961,11.645 75.806,11.979 76.757,12.239C77.182,12.353 77.57,12.472 77.921,12.597C78.274,12.721 78.644,12.884 79.033,13.086C79.421,13.287 79.746,13.504 80.009,13.735C80.274,13.967 80.489,14.248 80.658,14.578C80.827,14.908 80.908,15.263 80.899,15.643C80.899,16.095 80.794,16.521 80.584,16.92C80.373,17.319 80.096,17.654 79.753,17.926C79.41,18.198 79.024,18.418 78.596,18.587C78.168,18.755 77.732,18.855 77.287,18.888C76.578,18.888 75.899,18.686 75.25,18.281C74.601,17.878 74.142,17.358 73.873,16.722L70.989,17.325C71.264,18.192 71.722,18.965 72.368,19.647C73.012,20.328 73.765,20.854 74.626,21.223C75.487,21.594 76.38,21.778 77.302,21.778C78.14,21.778 78.956,21.619 79.753,21.301C80.551,20.983 81.252,20.554 81.854,20.016C82.456,19.478 82.942,18.828 83.309,18.067C83.676,17.305 83.86,16.507 83.86,15.672C83.86,15.116 83.766,14.581 83.579,14.069C83.393,13.557 83.141,13.1 82.828,12.698ZM52.783,21.778L65.006,21.778L65.006,18.923L55.658,18.923L55.658,12.432L62.665,12.432L62.665,9.577L55.658,9.577L55.658,3.087L65.006,3.087L65.006,0.231L52.783,0.231L52.783,21.778ZM11.277,16.185L21.781,0.221L21.781,21.778L18.906,21.778L18.906,9.659L11.277,21.291L3.649,9.659L3.649,21.778L0.773,21.778L0.773,0.221L11.277,16.185Z" style="fill:rgb(228,95,0);"></path>
+            </g>
+        </g>
+    </g>
+</svg>
+        <span class="d-inline-block ml-2">© 2026. All rights reserved.</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+</footer>
+<div class="bm-mobile-video-underlay"></div>
+<div aria-hidden="true" class="bm-modal modal fade" data-backdrop="static" data-controller="modal" data-keyboard="false" role="dialog" tabindex="-1">
+<div aria-labelledby="modal-label" class="bm-modal__container modal-dialog" role="document" tabindex="-1">
+<div class="bm-modal__content modal-content">
+<div class="modal-header bm-modal__header">
+<button aria-label="close" class="bm-modal__close bm-close-icon js-close-modal" data-dismiss="modal" type="button">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 378.303 378.303" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" aria-hidden="true" focusable="false">
+<polygon style="fill:#333;" points="378.303,28.285 350.018,0 189.151,160.867 28.285,0 0,28.285 160.867,189.151 0,350.018 
+	28.285,378.302 189.151,217.436 350.018,378.302 378.303,350.018 217.436,189.151 "></polygon>
+</svg>
+</button>
+</div>
+<div class="bm-modal__body modal-body js-modals">
+
+</div>
+</div>
+</div>
+</div>
+
+<div class="d-none">
+
+</div>
+
+
+
+
+
+
+<dialog id="gcn-masterclass-dialog" aria-labelledby="gcn-masterclass-title">
+  <div class="gcn-masterclass-dialog__content">
+    <form method="dialog" data-turbo="false"><button class="gcn-masterclass-dialog__close" aria-label="Close course details" autofocus>×</button></form>
+    <div class="gcn-masterclass-dialog__media">
+      <img data-masterclass-portrait alt="">
+      <span class="gcn-masterclass-dialog__sale" data-masterclass-sale></span>
+      <button class="gcn-masterclass-dialog__preview" type="button" data-masterclass-play>Watch Preview</button>
+      <video controls playsinline preload="none" aria-label="Course preview" tabindex="0" hidden></video>
+    </div>
+    <p class="gcn-masterclass-dialog__instructor" data-masterclass-instructor></p>
+    <h2 id="gcn-masterclass-title" class="gcn-masterclass-dialog__title" data-masterclass-title></h2>
+    <p class="gcn-masterclass-dialog__description" data-masterclass-description></p>
+    <p><del class="gcn-masterclass-dialog__old-price" data-masterclass-original-price></del>
+       <strong class="gcn-masterclass-dialog__price" data-masterclass-price></strong></p>
+    <a class="gcn-masterclass-dialog__enroll" data-masterclass-enroll data-turbo="false" target="_blank" rel="noopener noreferrer">Enroll Now</a>
+  </div>
+</dialog>
+</body></html>
