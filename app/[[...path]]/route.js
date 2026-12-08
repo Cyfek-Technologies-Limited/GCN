@@ -53,7 +53,7 @@ export async function GET(request, { params }) {
   }
 
   if (pathname === 'plans' || pathname === 'subscribe' || pathname === 'users/sign_up') {
-    return Response.redirect(new URL('/#section-pricing-options', url), 302)
+    return Response.redirect(new URL('/courses#section-pricing-options', url), 302)
   }
 
   const markup = await readFile(join(process.cwd(), 'www.bbcmaestro.com', 'index.html'), 'utf8')
