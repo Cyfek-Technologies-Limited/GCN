@@ -1,0 +1,64 @@
+#about.gcn-who {
+  background: #141414;
+  color: #f5f1e8;
+  padding: clamp(3rem, 6vw, 5rem) 1.25rem;
+}
+.gcn-who .gcn-who__inner { max-width: 60rem; margin-inline: auto; }
+.gcn-who .gcn-who__eyebrow {
+  color: #f5c538;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .13em;
+  text-transform: uppercase;
+  margin-bottom: .75rem;
+}
+.gcn-who .gcn-who__title {
+  max-width: 37rem;
+  margin: 0 0 1rem;
+  color: inherit;
+  font-family: Georgia, serif;
+  font-size: clamp(2rem, 4vw, 2.65rem);
+  font-weight: 700;
+  line-height: 1.04;
+}
+.gcn-who .gcn-who__intro {
+  max-width: 41rem;
+  color: #d8d1c4;
+  line-height: 1.45;
+  margin: 0 0 2.6rem;
+}
+.gcn-who .gcn-who__cards { display: grid; gap: 1rem; }
+.gcn-who .gcn-who__card {
+  padding: 1.65rem;
+  background: #1f1f1f;
+  border: 1px solid #303030;
+}
+.gcn-who .gcn-who__card::before {
+  content: "";
+  display: block;
+  width: 2rem;
+  height: 3px;
+  background: #f5c538;
+  margin-bottom: 1.25rem;
+}
+.gcn-who .gcn-who__card h3 {
+  color: inherit;
+  font: 700 1.5rem/1.2 Georgia, serif;
+  margin-bottom: .65rem;
+}
+.gcn-who .gcn-who__card p { color: #ccc5b8; font-size: .875rem; line-height: 1.45; margin-bottom: 1.2rem; }
+.gcn-who .gcn-who__card a {
+  color: #f5f1e8;
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  text-decoration: underline;
+  text-decoration-color: #f5c538;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .32rem;
+}
+.gcn-who .gcn-who__card a:hover { color: #f5c538; }
+@media (min-width: 768px) {
+  .gcn-who .gcn-who__cards { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

@@ -1,0 +1,32 @@
+.gcn-people {
+  padding: clamp(2.75rem, 6vw, 4rem) 1.25rem;
+  border-block: 1px solid #303030;
+  background: #1b1b1b;
+  color: #f5f1e8;
+}
+.gcn-people__inner { max-width: 60rem; margin-inline: auto; }
+.gcn-people__title {
+  margin: 0 0 .65rem;
+  color: inherit;
+  font: 700 clamp(1.85rem, 4vw, 2.2rem)/1.15 Georgia, serif;
+}
+.gcn-people__intro { margin: 0 0 1.85rem; color: #ccc5b8; font-size: .875rem; }
+.gcn-people__guests {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 10rem), 1fr));
+  gap: 1.1rem;
+}
+.gcn-people__guest { text-align: center; }
+.gcn-people__guest a { display: block; color: inherit; }
+.gcn-people__guest a:hover { color: #f5c538; }
+.gcn-people__guest img {
+  display: block;
+  width: 5.625rem;
+  height: 5.625rem;
+  margin: 0 auto .8rem;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 25%;
+}
+.gcn-people__guest h3 { margin: 0; color: inherit; font-size: .875rem; font-weight: 700; }
+.gcn-people__guest p { margin: .15rem 0 0; color: #ccc5b8; font-size: .75rem; }
