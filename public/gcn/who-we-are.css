@@ -1,9 +1,7 @@
 #about.gcn-who {
   background: #141414;
   color: #f5f1e8;
-  padding: clamp(3rem, 6vw, 5rem) 1.25rem;
 }
-.gcn-who .gcn-who__inner { max-width: 60rem; margin-inline: auto; }
 .gcn-who .gcn-who__eyebrow {
   color: #f5c538;
   font-size: .7rem;

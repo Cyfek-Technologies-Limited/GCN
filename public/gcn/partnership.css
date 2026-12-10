@@ -1,12 +1,10 @@
 #partner.gcn-partner {
   --partner-gold: #f5c538;
   --partner-dark: #141414;
-  padding: clamp(3rem, 6vw, 5rem) 1.25rem;
   background: var(--partner-gold);
   color: var(--partner-dark);
 }
 
-.gcn-partner .gcn-partner__inner { max-width: 60rem; margin-inline: auto; }
 .gcn-partner .gcn-partner__label {
   margin: 0 0 .8rem;
   font-size: .7rem;

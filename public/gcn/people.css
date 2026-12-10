@@ -1,10 +1,8 @@
 .gcn-people {
-  padding: clamp(2.75rem, 6vw, 4rem) 1.25rem;
   border-block: 1px solid #303030;
   background: #1b1b1b;
   color: #f5f1e8;
 }
-.gcn-people__inner { max-width: 60rem; margin-inline: auto; }
 .gcn-people__title {
   margin: 0 0 .65rem;
   color: inherit;
