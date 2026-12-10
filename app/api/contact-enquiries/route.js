@@ -1,5 +1,5 @@
 const topics = new Set(['Partnership', 'Masterclass', 'Advisory', 'Guest enquiry', 'Press'])
-const limits = { name: 160, company: 180, email: 254, topic: 40, intent: 100 }
+const limits = { name: 160, company: 180, email: 254, topic: 40, message: 4000, intent: 100 }
 
 export async function POST(request) {
   if (request.headers.get('sec-fetch-site') === 'cross-site') return reply('Submit from the GCN website.', 403)
@@ -13,7 +13,7 @@ export async function POST(request) {
   const enquiry = {}
   for (const [field, limit] of Object.entries(limits)) {
     const value = (form.get(field) ?? '').trim()
-    if ((!value && field !== 'intent') || value.length > limit) return reply('Please check the form fields.', 400)
+    if ((!value && field !== 'intent' && field !== 'message') || value.length > limit) return reply('Please check the form fields.', 400)
     enquiry[field] = value
   }
   if (!topics.has(enquiry.topic) || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(enquiry.email)) {

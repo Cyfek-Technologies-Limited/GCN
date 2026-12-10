@@ -159,6 +159,7 @@
 <link rel="stylesheet" href="/gcn/people.css">
 <link rel="stylesheet" href="/gcn/partnership.css">
 <link rel="stylesheet" href="/gcn/operators.css">
+<link rel="stylesheet" href="/gcn/contact.css">
 </head>
 <body class="" data-controller="cookiebot smartbanner">
 
@@ -272,7 +273,7 @@
     </div>
   </div>
 </section>
-<div id="ten-questions" class="u-section-padding-top bg-neutral-900">
+<div id="ten-questions" class="u-section-padding-top-sm u-section-padding-bottom-sm bg-neutral-900">
   <div class="text-neutral-50 full-width">
 <div class="container bm-container-md"><div class="align-items-xs-center d-flex flex-column flex-xs-row justify-content-between vc-carousel__header">
       <h2 class="h2 text-neutral-50 mb-0 mr-4 mr-sm-0 vc-h2">
@@ -481,7 +482,7 @@
 
 
 <!-- gcn:course-catalog:end -->
-          <div class="u-section-padding-top-lg bg-neutral-900">
+          <div class="u-section-padding-top-sm bg-neutral-900">
 <section class="container bm-container-md" aria-labelledby="gcn-highlights">
   <h2 class="vc-h2 text-white mb-4" id="gcn-highlights">Explore GCN</h2>
   <div class="row">
@@ -747,17 +748,30 @@
   <p class="text-neutral-200 font-lrg">We started GCN to make practical business knowledge easier to find and use. We’re building a place where founders and operators can share what they’ve learned and where people building businesses across Africa can find ideas they can put to work.</p>
   <p><strong>Hassan Uthman</strong> is GCN’s Chief Marketing Officer.</p>
 </div></section>
-<section class="bg-neutral-900 u-section-padding-top u-section-padding-bottom u-scroll-margin-top" id="contact"><div class="container bm-container-md">
-  <h2 class="h2 vc-h2 text-neutral-50 mb-4">Let’s talk.</h2>
-  <form class="bm-container-sm ml-0" method="post" action="/api/contact-enquiries" data-gcn-contact data-turbo="false">
-    <label class="d-block text-neutral-50">Name <input class="form-control mb-3" name="name" autocomplete="name" maxlength="160" required></label>
-    <label class="d-block text-neutral-50">Company <input class="form-control mb-3" name="company" autocomplete="organization" maxlength="180" required></label>
-    <label class="d-block text-neutral-50">Email <input class="form-control mb-3" name="email" type="email" autocomplete="email" maxlength="254" required></label>
-    <label class="d-block text-neutral-50">What are you interested in? <select class="form-control mb-3" name="topic" required><option value="">Select a topic</option><option>Partnership</option><option>Masterclass</option><option>Advisory</option><option>Guest enquiry</option><option>Press</option></select></label>
-    <p role="status" data-gcn-contact-status></p>
-    <div class="d-flex flex-wrap"><button type="submit" class="btn btn-primary mr-3 mb-2">Send enquiry</button><a class="btn btn-ghost-white mb-2" href="/contact">Other ways to contact GCN</a></div>
-  </form>
-</div></section>
+<section class="gcn-contact u-section-padding-top u-section-padding-bottom u-scroll-margin-top" id="contact" aria-labelledby="gcn-contact-title">
+  <div class="container bm-container-md gcn-contact__layout">
+    <div class="gcn-contact__details">
+      <h2 id="gcn-contact-title">Let’s talk.</h2>
+      <p>Partnerships, masterclasses, advisory, guest enquiries and press. Tell us what you need and we will come back to you.</p>
+      <p class="gcn-contact__direct"><a href="mailto:contact@email">[contact@email]</a><br><a href="https://wa.me/">[WhatsApp number]</a></p>
+      <nav class="gcn-contact__socials" aria-label="GCN social media">
+        <a href="https://youtube.com/@greatconversationnetwork">YouTube</a>
+        <a href="https://www.instagram.com/greatconversationnetwork/">Instagram</a>
+        <a href="https://www.linkedin.com/company/great-conversation-network">LinkedIn</a>
+        <a href="https://www.tiktok.com/@greatconversationnetwork">TikTok</a>
+      </nav>
+    </div>
+    <form class="gcn-contact__form" method="post" action="/api/contact-enquiries" data-gcn-contact data-turbo="false">
+      <label>Name <input name="name" autocomplete="name" maxlength="160" required></label>
+      <label>Company <input name="company" autocomplete="organization" maxlength="180" required></label>
+      <label>Email <input name="email" type="email" autocomplete="email" maxlength="254" required></label>
+      <label>I am enquiring about <select name="topic" required><option value="">Select a topic</option><option>Partnership</option><option>Masterclass</option><option>Advisory</option><option>Guest enquiry</option><option>Press</option></select></label>
+      <label>Message <textarea name="message" maxlength="4000" rows="4"></textarea></label>
+      <p role="status" data-gcn-contact-status></p>
+      <button type="submit">Send message</button>
+    </form>
+  </div>
+</section>
 </main>
 <footer class="bm-footer">
 
