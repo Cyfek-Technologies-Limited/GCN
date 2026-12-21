@@ -1,11 +1,20 @@
-import { assetHosts, compiledStylesheet } from './lib/site-files.mjs'
+import { assetHosts } from './lib/site-files.mjs'
 
-export default {
+const nextConfig = {
   outputFileTracingIncludes: {
     '/*': [
-      './' + compiledStylesheet,
+      './.generated/site.css',
       './www.bbcmaestro.com/*',
+      './data/*',
       ...assetHosts.map(host => './' + host + '/**/*'),
     ],
   },
+  async rewrites() {
+    return assetHosts.map(host => ({
+      source: '/' + host + '/:path*',
+      destination: '/asset-proxy/' + host + '/:path*',
+    }))
+  },
 }
+
+export default nextConfig

@@ -1,4 +1,4 @@
-import { advisoryServices, businessSizes } from '../../../lib/gcn-advisory.js'
+import { advisoryServices, businessSizes } from '../../../lib/gcn-advisory-data.js'
 
 const serviceIds = new Set([...advisoryServices.map(service => service.id), 'custom'])
 const fields = {

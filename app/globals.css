@@ -1,0 +1,6 @@
+/* Tailwind utilities are important so page-level utilities can override legacy CSS rules. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' important;
+
+@source './';
+@source '../components';

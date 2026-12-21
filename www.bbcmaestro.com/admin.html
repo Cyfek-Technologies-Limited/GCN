@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>Admin Dashboard | GCN</title>
+  <link rel="icon" href="/gcn/logo.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="/gcn/admin.css">
+  <script src="/gcn/admin.js" defer></script>
+  <script src="/gcn/ten-questions-admin.js" defer></script>
+</head>
+<body class="gcn-admin">
+  <aside class="admin-sidebar">
+    <a href="/admin" class="admin-brand"><img src="/gcn/logo.jpeg" alt=""><span>GCN</span></a>
+    <nav aria-label="Admin navigation" class="admin-nav">
+      <a class="active" href="/admin"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard</span></a>
+      <a href="#videos"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg><span>Videos</span></a>
+      <a href="#images"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><span>Images</span></a>
+      <a href="#newsroom"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h4v4H7zm7 0h3m-3 3h3M7 14h10m-10 3h10"/></svg><span>Newsroom</span></a>
+      <a href="#questions" data-open-section="questions"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg><span>The 10 Questions</span></a>
+      <a href="#pages"><svg viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7m-7 4h7"/></svg><span>Pages</span></a>
+      <a href="#partners"><svg viewBox="0 0 24 24"><path d="m3 11 5-5 4 3 4-3 5 5-3 3-2-1-4 5-4-3-2 1z"/><path d="m8 13 4 3m-1-5 5 4m-2-7 4 3"/></svg><span>Partner with Us</span></a>
+      <a href="#ads"><svg viewBox="0 0 24 24"><path d="m3 10 15-5v14L3 14z"/><path d="m7 15 2 6h4l-2-5m9-8 3-2m-3 7h3"/></svg><span>Ads &amp; Promotions</span><small>⌄</small></a>
+      <a href="#settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="m19.4 15 1.3 1-1.5 2.6-1.6-.6a8 8 0 0 1-1.8 1l-.3 1.7h-3l-.3-1.7a8 8 0 0 1-1.8-1l-1.6.6-1.5-2.6 1.3-1a8 8 0 0 1 0-2l-1.3-1 1.5-2.6 1.6.6a8 8 0 0 1 1.8-1l.3-1.7h3l.3 1.7a8 8 0 0 1 1.8 1l1.6-.6 1.5 2.6-1.3 1a8 8 0 0 1 0 2Z" transform="translate(-1 -1)"/></svg><span>Settings</span></a>
+    </nav>
+    <a class="admin-logout" href="/"><svg viewBox="0 0 24 24"><path d="M10 17l5-5-5-5m5 5H3m8-9h9v18h-9"/></svg><span>Logout</span></a>
+  </aside>
+
+  <main class="admin-main">
+    <header class="admin-topbar">
+      <div><h1>Admin Dashboard</h1><p>Welcome back! Here's what's happening with your site.</p></div>
+      <div class="admin-account"><button class="admin-bell" type="button" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12h4"/></svg><i></i></button><span class="admin-avatar">A</span><button type="button" class="admin-user">Admin <span>⌄</span></button></div>
+    </header>
+
+    <section class="admin-stats" aria-label="Website overview">
+      <article class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m10 7 7 5-7 5z"/></svg></span><div class="stat-number"><strong>24</strong><span>Total Videos</span></div><span class="stat-change">↑ 12%</span></article>
+      <article class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span><div class="stat-number"><strong>118</strong><span>Total Images</span></div><span class="stat-change">↑ 8%</span></article>
+      <article class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 7h10v4H7zm0 7h10m-10 3h7"/></svg></span><div class="stat-number"><strong>32</strong><span>Newsroom Posts</span></div><span class="stat-change">↑ 10%</span></article>
+      <article class="stat-card"><span class="stat-icon"><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2"/><path d="M3 19v-2a6 6 0 0 1 12 0v2zm13-7a4 4 0 0 1 5 4v3h-4"/></svg></span><div class="stat-number"><strong>7</strong><span>The 10 Questions</span></div><span class="stat-change">↑ 0%</span></article>
+    </section>
+
+    <div class="admin-content-grid">
+      <section class="admin-panel ad-panel" id="ads" aria-labelledby="ads-title">
+        <header class="panel-heading"><h2 id="ads-title"><span class="heading-icon"><svg viewBox="0 0 24 24"><path d="m3 10 15-5v14L3 14z"/><path d="m7 15 2 6h4l-2-5m9-8 3-2m-3 7h3"/></svg></span>Ads &amp; Promotions</h2><button class="yellow-button create-ad" type="button"><b>＋</b> Create Ad</button></header>
+        <form id="ad-form" class="ad-form">
+          <div class="ad-form-top">
+            <label class="upload-box" for="ad-media"><svg viewBox="0 0 32 32"><path d="M8 22a6 6 0 0 1-.5-12A9 9 0 0 1 25 13a5 5 0 0 1-1 10h-4"/><path d="M16 27V15m-5 5 5-5 5 5"/></svg><strong>Upload Media</strong><span>Drag and drop or click to upload</span><small>Supports: Video, Image, Text</small><input id="ad-media" type="file" accept="image/*,video/*"></label>
+            <div class="ad-settings"><label>Ad Type<select name="adType"><option>Pop-up</option><option>Banner</option><option>Inline</option></select></label><label>Position<select name="position"><option>Top Right</option><option>Top Left</option><option>Bottom Right</option><option>Bottom Left</option></select></label><label class="duration-field">Display Duration<span class="date-input"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><select name="duration"><option>1 Day</option><option>3 Days</option><option>1 Week</option><option>1 Month</option></select></span></label></div>
+          </div>
+          <div class="ad-editor-row">
+            <div class="editor-wrap"><label for="ad-copy">Content</label><div class="editor-tools" role="toolbar" aria-label="Text formatting"><button type="button" data-command="bold" aria-label="Bold"><b>B</b></button><button type="button" data-command="italic" aria-label="Italic"><i>I</i></button><button type="button" data-command="underline" aria-label="Underline"><u>U</u></button><button type="button" data-command="createLink" aria-label="Insert link">↗</button><button type="button" data-command="insertUnorderedList" aria-label="Bulleted list">☷</button><button type="button" data-command="insertOrderedList" aria-label="Numbered list">☷</button><button type="button" data-command="justifyLeft" aria-label="Align left">☰</button><button type="button" data-command="justifyCenter" aria-label="Align center">≡</button><button type="button" data-command="justifyRight" aria-label="Align right">☰</button></div><div class="ad-copy" id="ad-copy" contenteditable="true" data-placeholder="Enter ad text..."></div></div>
+            <div class="ad-preview-wrap"><label>Preview</label><div class="ad-preview" id="ad-preview"><img src="/gcn/media/10-questions/X9zwdUxJmUA-HD.jpg" alt="" id="ad-preview-image"><div class="preview-copy"><strong id="preview-title">GCN Event</strong><span id="preview-description">Don't Miss Out!</span><a href="#preview">Learn More</a></div><button type="button" aria-label="Close preview" class="preview-close">×</button></div></div>
+          </div>
+          <div class="ad-submit-row"><button class="yellow-button publish-button" type="submit"><span>➤</span> Publish Ad</button><p role="status" id="ad-status"></p></div>
+        </form>
+      </section>
+
+      <aside class="admin-side-column">
+        <section class="admin-panel activity-panel" aria-labelledby="activity-title"><header class="panel-heading"><h2 id="activity-title"><span class="heading-icon"><svg viewBox="0 0 24 24"><path d="M4 20V11h4v9zm6 0V5h4v15zm6 0V2h4v18z"/></svg></span>Recent Activity</h2><a class="view-all" href="#activity">View All →</a></header>
+          <ul class="activity-list">
+            <li><span class="activity-mark activity-video">▶</span><div><strong>A new video was uploaded</strong><small>2 hours ago</small></div><img src="/gcn/media/10-questions/ExO1AxJk0VE-HD.jpg" alt=""></li>
+            <li><span class="activity-mark activity-news">▤</span><div><strong>A new post was published</strong><small>3 hours ago</small></div><img src="/gcn/media/talk-shows/INFXstevwps-HD.jpg" alt=""></li>
+            <li><span class="activity-mark activity-image">▧</span><div><strong>An image was uploaded</strong><small>1 day ago</small></div><img src="/gcn/media/masterclass/business-800.jpg" alt=""></li>
+            <li><span class="activity-mark activity-partner">♙</span><div><strong>Partner information updated</strong><small>1 day ago</small></div><img src="/gcn/media/talk-shows/BQFP2xwqfSo-HD.jpg" alt=""></li>
+          </ul>
+        </section>
+        <section class="admin-panel quick-panel" aria-labelledby="quick-title"><header class="panel-heading"><h2 id="quick-title"><span class="heading-icon quick-icon">✦</span>Quick Links</h2></header><div class="quick-links"><button type="button" data-open-upload="video">▷ <span>Upload Video</span></button><button type="button" data-open-upload="image">▧ <span>Upload Image</span></button><button type="button" data-open-section="newsroom">▤ <span>Publish News</span></button><button type="button" data-open-section="questions">☷ <span>Update 10 Questions</span></button></div></section>
+      </aside>
+    </div>
+    <section class="admin-panel questions-manager" id="questions" data-questions-manager hidden aria-labelledby="questions-manager-title">
+      <header class="panel-heading questions-manager__heading"><div><h2 id="questions-manager-title">The 10 Questions</h2><p>Manage the cards shown in the landing page’s 10 Questions section.</p></div><button type="button" class="yellow-button" data-add-question>＋ Add item</button></header>
+      <p class="questions-manager__status" role="status" data-question-status></p>
+      <div class="question-items" data-question-items></div>
+      <form class="question-editor" data-question-form hidden>
+        <h3 data-editor-heading>New 10 Questions item</h3>
+        <input type="hidden" name="id">
+        <div class="question-editor__fields">
+          <label>Card label <input name="title" maxlength="80" placeholder="E01" required></label>
+          <label>Subtext <textarea name="subtitle" maxlength="180" rows="2" placeholder="Episode name or short description"></textarea></label>
+          <label>Image path or URL <input name="image" maxlength="500" placeholder="/gcn/media/... (or upload an image below)"></label>
+          <label>Or upload an image <input name="imageFile" type="file" accept="image/jpeg,image/png,image/webp"></label>
+          <label>Destination link <input name="link" maxlength="500" placeholder="/episodes/episode-name" required></label>
+        </div>
+        <div class="question-editor__actions"><button class="yellow-button" type="submit">Save item</button><button class="plain-button" type="button" data-cancel-question>Cancel</button></div>
+      </form>
+    </section>
+    <input type="file" id="quick-upload" hidden>
+    <div class="admin-toast" id="admin-toast" role="status" aria-live="polite"></div>
+  </main>
+</body>
+</html>
