@@ -19,7 +19,10 @@ export default function HomePage() {
           />
           <div className="gcn-landing-hero__shade" />
           <div className="gcn-landing-hero__copy flex  mt-10">
-            <h1 id="gcn-landing-title" className="leading-[1.2]  text-[4rem] ">
+            <h1
+              id="gcn-landing-title"
+              className="leading-[1.2]  lg:text-[4rem] "
+            >
               Africa’s Business
               <br className="" />
               Intelligence Network.
